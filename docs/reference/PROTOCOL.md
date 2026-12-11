@@ -204,8 +204,8 @@ When a protocol contains `_selected_experiments`, the runner now matches them
 portably by dataset-relative suffix as well as absolute path. This keeps the
 same reduced protocol JSON usable across different clone roots, for example:
 
-- `/home/rodrigo/cVAe_2026_shape_fullcircle/...`
-- `/mnt/clone_a/cVAe_2026_shape_fullcircle/...`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/...`
+- `${VLC_STORAGE_ROOT}/cVAe_2026_shape_fullcircle/...`
 
 without editing the protocol file.
 

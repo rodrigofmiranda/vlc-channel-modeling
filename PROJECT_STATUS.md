@@ -6,9 +6,9 @@
 
 ## Repo E Branch
 
-- repo local: `/home/rodrigo/cVAe_2026_shape_fullcircle`
+- repo local: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
 - branch ativa: `research/full-circle`
-- remote ativa: `origin git@github.com:rodrigofmiranda/cVAe_2026.git`
+- remote ativa: `origin [contact omitted]:rodrigofmiranda/vlc-channel-modeling.git`
 - objetivo desta branch: avaliar a linha `Full Circle` separadamente da linha
   `Full Square`, incluindo a auditoria de vieses geometricos herdados da fase
   anterior

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import os
 import argparse
 import csv
 import json
@@ -152,8 +153,8 @@ def main() -> None:
     control_tag = "S27cov_sciv1_ctrl_lc0p25_t0p03_a1p50_tau0p75_tc0p35_wmax3p0"
     block_a = BlockConfig(
         name="A",
-        log_path=Path("/home/rodrigo/cVAe_2026_shape/outputs/_launch_logs/run_support_scientific_block_a_clean_20260409_010200.log"),
-        base_dir=Path("/home/rodrigo/cVAe_2026_shape/outputs/support_ablation/final_grid/e2_scientific_screen_v1/block_a_clean"),
+        log_path=Path(("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/_launch_logs/run_support_scientific_block_a_clean_20260409_010200.log").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))),
+        base_dir=Path(("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/support_ablation/final_grid/e2_scientific_screen_v1/block_a_clean").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))),
         control_tag=control_tag,
         family_tags=[
             control_tag,
@@ -164,8 +165,8 @@ def main() -> None:
     )
     block_b = BlockConfig(
         name="B",
-        log_path=Path("/home/rodrigo/cVAe_2026_shape/outputs/_launch_logs/run_support_scientific_block_b_clean_20260409_010200.log"),
-        base_dir=Path("/home/rodrigo/cVAe_2026_shape/outputs/support_ablation/final_grid/e2_scientific_screen_v1/block_b_clean"),
+        log_path=Path(("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/_launch_logs/run_support_scientific_block_b_clean_20260409_010200.log").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))),
+        base_dir=Path(("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/support_ablation/final_grid/e2_scientific_screen_v1/block_b_clean").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))),
         control_tag=control_tag,
         family_tags=[
             control_tag,

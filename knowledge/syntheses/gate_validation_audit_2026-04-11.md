@@ -18,13 +18,13 @@ The goal is to answer a narrower question before further optimisation around
 
 Canonical implementation:
 
-- thresholds: [validation_summary.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/validation_summary.py)
-- stat-test suite: [stat_tests/__init__.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/stat_tests/__init__.py)
-- MMD test: [mmd.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/stat_tests/mmd.py)
-- Energy test: [energy.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/stat_tests/energy.py)
-- FDR correction: [fdr.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/stat_tests/fdr.py)
-- direct evaluation path: [engine.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/engine.py)
-- protocol path: [run.py](/home/rodrigo/cVAe_2026_shape/src/protocol/run.py)
+- thresholds: [validation_summary.py](~/cVAe_2026_shape/src/evaluation/validation_summary.py)
+- stat-test suite: [stat_tests/__init__.py](~/cVAe_2026_shape/src/evaluation/stat_tests/__init__.py)
+- MMD test: [mmd.py](~/cVAe_2026_shape/src/evaluation/stat_tests/mmd.py)
+- Energy test: [energy.py](~/cVAe_2026_shape/src/evaluation/stat_tests/energy.py)
+- FDR correction: [fdr.py](~/cVAe_2026_shape/src/evaluation/stat_tests/fdr.py)
+- direct evaluation path: [engine.py](~/cVAe_2026_shape/src/evaluation/engine.py)
+- protocol path: [run.py](~/cVAe_2026_shape/src/protocol/run.py)
 
 Current thresholds:
 
@@ -66,9 +66,9 @@ It matches two ideas that are consistent with the project literature:
 
 Local support:
 
-- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md](/home/rodrigo/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
-- [shu_2020_probabilistic_shaping_optical.md](/home/rodrigo/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
-- [vlc_shaping_experimental_methodology_2026-04-03.md](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/vlc_shaping_experimental_methodology_2026-04-03.md)
+- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md](~/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
+- [shu_2020_probabilistic_shaping_optical.md](~/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
+- [vlc_shaping_experimental_methodology_2026-04-03.md](~/cVAe_2026_shape/knowledge/syntheses/vlc_shaping_experimental_methodology_2026-04-03.md)
 
 ### 2. The project is not relying on a single metric
 

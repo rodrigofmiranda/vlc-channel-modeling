@@ -7,12 +7,12 @@ This file stays at repo root because Claude-style tooling commonly looks for
 
 Read the common guide first:
 
-- [docs/agents/AI_AGENT_GUIDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
-- [docs/active/WORKING_STATE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
+- [docs/agents/AI_AGENT_GUIDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
+- [docs/active/WORKING_STATE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
 
 Then read:
 
-- [docs/agents/REVIEW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
+- [docs/agents/REVIEW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
 
 ## Claude-Specific Start
 

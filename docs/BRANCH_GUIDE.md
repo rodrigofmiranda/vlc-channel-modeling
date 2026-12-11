@@ -15,8 +15,8 @@ the project, do not start by guessing from the branch names alone.
 ## How To Copy The Current Active Work
 
 ```bash
-git clone https://github.com/rodrigofmiranda/cVAe_2026.git
-cd cVAe_2026
+git clone https://github.com/rodrigofmiranda/vlc-channel-modeling.git
+cd vlc-channel-modeling
 git fetch --all --prune
 git switch feat/mdn-g5-recovery-explore-remote
 git lfs install --local
@@ -44,7 +44,7 @@ history do not line up perfectly in the current `outputs/` tree.
 - recovered pre-migration historical outputs were copied into the local-only directory `outputs/_recovered_vlc_backup_20260402`
 - the recovered inventory is indexed in `outputs/_recovered_vlc_backup_20260402/inventory.csv`
 - that recovered set currently preserves historical evidence for `feat/sample-aware-mmd`, `feat/sample-aware-mmd-gpu`, and `feat/seq-bigru-residual-cvae`
-- `feat/delta-residual-adv` still exists mainly as a historical documentation trail; docs reference its former `/workspace/2026/feat_delta_residual_adv/...` runs, but that original worktree is not currently preserved on disk
+- `feat/delta-residual-adv` still exists mainly as a historical documentation trail; docs reference its former `${VLC_PROJECT_ROOT}/feat_delta_residual_adv/...` runs, but that original worktree is not currently preserved on disk
 - older manifests often store `git_commit` without `git_branch`, so branch attribution for legacy runs may still require commit ancestry or the recovered inventory
 - newer protocol manifests now record both `git_commit` and `git_branch`, which should make future audits direct
 

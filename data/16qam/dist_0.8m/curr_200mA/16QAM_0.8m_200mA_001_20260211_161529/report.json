@@ -1,5 +1,5 @@
 {
-  "exp_dir": "H:\\Meu Drive\\Doutorado\\IA\\1-Data\\Dataraw\\16QAM_ORGANIZED_2026\\dist_0.8m\\curr_200mA\\16QAM_0.8m_200mA_001_20260211_161529",
+  "exp_dir": "data/16qam/dist_0.8m/curr_200mA/16QAM_0.8m_200mA_001_20260211_161529",
   "dist_m": 0.8,
   "curr_mA": 200.0,
   "regime_id": "dist_0p8m__curr_200mA",

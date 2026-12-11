@@ -5,7 +5,7 @@ This note is the handoff snapshot for the Full Circle worktree after the
 
 ## Current Worktree
 
-- repo root: `/home/rodrigo/cVAe_2026_shape_fullcircle`
+- repo root: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
 - active branch: `research/full-circle`
 - intended next active line: decide whether this worktree is parked or receives
   one last very local retune around the current soft-radial reference

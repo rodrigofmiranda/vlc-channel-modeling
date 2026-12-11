@@ -163,7 +163,7 @@ For this repo, the most useful lesson is:
 
 Server-local folder analyzed:
 
-- `/home/rodrigo/Aquisições`
+- `${VLC_WORKSPACE_ROOT}/Aquisições`
 
 Main files inspected:
 

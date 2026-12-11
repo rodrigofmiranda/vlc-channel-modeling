@@ -18,11 +18,11 @@ It is meant to answer:
 
 Generated artifacts:
 
-- table: [gate_threshold_calibration_table.csv](/home/rodrigo/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/gate_threshold_calibration_table.csv)
-- report: [gate_threshold_calibration_report.md](/home/rodrigo/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/gate_threshold_calibration_report.md)
-- positive pool: [positive_pool_rows.csv](/home/rodrigo/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/positive_pool_rows.csv)
-- negative pool: [negative_pool_rows.csv](/home/rodrigo/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/negative_pool_rows.csv)
-- script: [calibrate_twin_gate_thresholds.py](/home/rodrigo/cVAe_2026_shape/scripts/analysis/calibrate_twin_gate_thresholds.py)
+- table: [gate_threshold_calibration_table.csv](~/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/gate_threshold_calibration_table.csv)
+- report: [gate_threshold_calibration_report.md](~/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/gate_threshold_calibration_report.md)
+- positive pool: [positive_pool_rows.csv](~/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/positive_pool_rows.csv)
+- negative pool: [negative_pool_rows.csv](~/cVAe_2026_shape/outputs/analysis/gate_threshold_calibration_20260411/negative_pool_rows.csv)
+- script: [calibrate_twin_gate_thresholds.py](~/cVAe_2026_shape/scripts/analysis/calibrate_twin_gate_thresholds.py)
 
 ## Calibration Method
 
@@ -162,5 +162,5 @@ The next methodological step should be:
 
 1. implement the split between twin validation and statistical screen
 2. if we accept these new thresholds, update the canonical gate table in
-   [validation_summary.py](/home/rodrigo/cVAe_2026_shape/src/evaluation/validation_summary.py)
+   [validation_summary.py](~/cVAe_2026_shape/src/evaluation/validation_summary.py)
 3. rerun gate recomputation on key finalists to see how the historical picture changes

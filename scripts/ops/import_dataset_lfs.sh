@@ -8,7 +8,7 @@ Usage:
 
 Example:
   scripts/ops/import_dataset_lfs.sh \
-    "/mnt/h/Meu Drive/Doutorado/IA/1-Data/Dataset/16QAM_DATASET_2026" \
+    "/path/to/local/16QAM_DATASET_2026" \
     "dataset_16qam_organized"
 
 Behavior:

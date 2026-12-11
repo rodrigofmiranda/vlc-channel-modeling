@@ -8,6 +8,7 @@
 # Title: channel_dataset_full_square
 # GNU Radio version: 3.10.7.0
 
+import os
 from gnuradio import blocks
 import numpy
 from gnuradio import digital
@@ -60,13 +61,20 @@ def _build_interleaved_iq_int16(samples, source_mode="square", seed=None, circle
 class channel_dataset(gr.top_block):
 
     def __init__(self, source_mode="square", seed=None, sent_fname=None, recv_fname=None, circle_radius_scale=1.0):
+        rx_address = os.environ.get("VLC_RX_USRP_ADDRESS", "").strip()
+        tx_address = os.environ.get("VLC_TX_USRP_ADDRESS", "").strip()
+        if not rx_address or not tx_address:
+            raise RuntimeError(
+                "Set VLC_RX_USRP_ADDRESS and VLC_TX_USRP_ADDRESS before running acquisition."
+            )
+
         source_mode_norm = str(source_mode).strip().lower()
         if source_mode_norm in ("circle", "circular", "full_circle"):
             flowgraph_name = "channel_dataset_full_circle"
-            default_dir = "/home/rodrigo/Documents/Amplificado/FULLCIRCLE"
+            default_dir = ("__VLC_WORKSPACE_ROOT__/Documents/Amplificado/FULLCIRCLE").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
         else:
             flowgraph_name = "channel_dataset_full_square"
-            default_dir = "/home/rodrigo/Documents/Amplificado/FULLSQUARE"
+            default_dir = ("__VLC_WORKSPACE_ROOT__/Documents/Amplificado/FULLSQUARE").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
 
         gr.top_block.__init__(self, flowgraph_name, catch_exceptions=True)
 
@@ -94,7 +102,7 @@ class channel_dataset(gr.top_block):
         ##################################################
 
         self.uhd_usrp_source_0 = uhd.usrp_source(
-            ",".join(("addr0=192.168.10.3", "")),
+            ",".join((f"addr0={rx_address}", "")),
             uhd.stream_args(
                 cpu_format="fc32",
                 args='',
@@ -110,7 +118,7 @@ class channel_dataset(gr.top_block):
         self.uhd_usrp_source_0.set_bandwidth((samp_rate/2), 0)
         self.uhd_usrp_source_0.set_normalized_gain(rf_gain, 0)
         self.uhd_usrp_sink_0 = uhd.usrp_sink(
-            ",".join(("addr0=192.168.10.2", '')),
+            ",".join((f"addr0={tx_address}", '')),
             uhd.stream_args(
                 cpu_format="fc32",
                 args='',

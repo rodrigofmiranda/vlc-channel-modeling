@@ -263,14 +263,14 @@ becomes ambiguous and should not be used as a clean scientific record.
 Launcher:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_shape
+cd ~/cVAe_2026_shape
 scripts/ops/train_support_scientific_screen.sh --seed 42
 ```
 
 If we want stronger statistics:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_shape
+cd ~/cVAe_2026_shape
 STAT_MODE=full scripts/ops/train_support_scientific_screen.sh --seed 42
 ```
 

@@ -15,7 +15,7 @@ Answer quickly:
 ## Primary Tool
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 python scripts/summarize_experiment.py outputs/exp_YYYYMMDD_HHMMSS
 ```
 
