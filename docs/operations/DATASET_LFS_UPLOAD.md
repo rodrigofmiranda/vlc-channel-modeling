@@ -26,7 +26,7 @@ git lfs version
 If your dataset is on Windows drive `H:`, in WSL the path is usually:
 
 ```bash
-/mnt/h/...
+${VLC_STORAGE_ROOT}/...
 ```
 
 ## One-command Import (recommended)
@@ -41,7 +41,7 @@ Example for the 16QAM dataset:
 
 ```bash
 scripts/ops/import_dataset_lfs.sh \
-  "/mnt/h/Meu Drive/Doutorado/IA/1-Data/Dataset/16QAM_DATASET_2026" \
+  "${VLC_STORAGE_ROOT}/Meu Drive/Doutorado/IA/1-Data/Dataset/16QAM_DATASET_2026" \
   "dataset_16qam_organized"
 ```
 

@@ -7,7 +7,7 @@ de execução.
 
 - `agents/`
   Material de handoff com IA secundária, substituído pelo guia ativo
-  [AI_AGENT_GUIDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
+  [AI_AGENT_GUIDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
 - `branching/`
   Notas antigas de planejamento de branches que já não refletem o worktree unificado
 - `ideas/`
@@ -22,4 +22,4 @@ de execução.
 ## Regra
 
 Se uma tarefa depender de um documento arquivado, compare primeiro com o mapa
-ativo em [docs/README.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/README.md).
+ativo em [docs/README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/README.md).

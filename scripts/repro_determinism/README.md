@@ -6,8 +6,8 @@ deterministic training. See `docs/REPRODUCIBILITY_DETERMINISM_141943.md` for the
 full write-up.
 
 > ⚠️ These are provenance scripts with **host-specific absolute paths** (the
-> shared GPU box: eduardo repo at `/home/eduardo/cVAe_2026`, this clone at
-> `/home/rodrigo/cvae_det`, dataset mounted into the container at the canonical
+> shared GPU box: eduardo repo at `${VLC_WORKSPACE_ROOT}/cVAe_2026`, this clone at
+> `${VLC_WORKSPACE_ROOT}/cvae_det`, dataset mounted into the container at the canonical
 > `/workspace/...` path). Adapt the paths before reuse elsewhere.
 
 ## What each script does

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Compare per-epoch val_recon_loss across the 4 demo runs to test bit-identity."""
+import os
 import json, glob, sys
 
 def load(sub):
-    pats = sorted(glob.glob(f"/home/rodrigo/cvae_det_out/{sub}/exp_*/logs/train/training_history.json"))
+    pats = sorted(glob.glob((f"__VLC_WORKSPACE_ROOT__/cvae_det_out/{sub}/exp_*/logs/train/training_history.json").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))))
     if not pats:
         return None
     h = json.load(open(pats[-1]))

@@ -9,9 +9,9 @@ docker run --rm \
   -e CVAE_DETERMINISTIC="$DET" -e CVAE_DET_ENV="$ENVF" -e CVAE_DET_OPDET="$OPDET" -e CVAE_DET_SETSEED="$SETSEED" \
   -e REPRO_OUT_SUBDIR="iso_${TAG}" \
   -u "$(id -u):$(id -g)" \
-  -v /home/eduardo/cVAe_2026:/workspace/2026/feat_seq_bigru_residual_cvae \
-  -v /home/rodrigo/cvae_det/src:/workspace/2026/feat_seq_bigru_residual_cvae/src:ro \
-  -v /home/rodrigo/cvae_det_out:/workspace/repro_outputs \
+  -v ${VLC_REFERENCE_WORKSPACE_ROOT:-${VLC_WORKSPACE_ROOT:-$HOME}}/cVAe_2026:/workspace/2026/feat_seq_bigru_residual_cvae \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/src:/workspace/2026/feat_seq_bigru_residual_cvae/src:ro \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out:/workspace/repro_outputs \
   -w /workspace/2026/feat_seq_bigru_residual_cvae \
   --entrypoint bash \
-  vlc/tf25-gpu-ready:1 -lc "$(cat /home/rodrigo/cvae_det/det_iso.sh)"
+  vlc/tf25-gpu-ready:1 -lc "$(cat ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/det_iso.sh)"

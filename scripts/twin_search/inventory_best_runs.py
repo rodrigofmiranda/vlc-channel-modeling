@@ -5,21 +5,19 @@ Scans known output roots, classifies each run as good-basin (val_recon <= -4.6)
 or bad-basin, and joins the protocol leaderboard (n_pass / gates) when present.
 Prints a ranked table of the good-basin runs — the "best runs" report.
 
-NOTE: host-specific roots (shared GPU box). /home/eduardo is not listable by the
-rodrigo user, so eduardo's runs must be reached via an explicit root *below* it.
-Override roots via argv. Different-geometry lines (full_circle / shape) are
+Pass explicit output roots on the command line when the local defaults do not fit your workspace. Different-geometry lines (full_circle / shape) are
 excluded because their val_recon scale is not comparable to full_square.
 """
 import json, os, csv, subprocess, sys
 
 DEFAULT_ROOTS = [
-    "/home/eduardo/cVAe_2026/outputs",
-    "/home/rodrigo/cVAe_2026_full_square/outputs",
-    "/home/rodrigo/cVAe_2026_mdn_return/outputs",
-    "/home/rodrigo/cvae_repro_141943/outputs",
-    "/home/rodrigo/repro_c622/outputs",
-    "/home/rodrigo/cvae_repro_outputs",
-    "/home/rodrigo/cvae_det_out",
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_REFERENCE_WORKSPACE_ROOT", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026_full_square/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026_mdn_return/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cvae_repro_141943/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/repro_c622/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cvae_repro_outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cvae_det_out").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
 ]
 GOOD = -4.6  # full_square good-basin threshold (bad basin never goes below ~-3.98)
 

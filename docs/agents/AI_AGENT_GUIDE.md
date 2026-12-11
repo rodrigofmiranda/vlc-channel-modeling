@@ -5,8 +5,8 @@ assistant.
 
 Tool-specific root files still exist because some tools auto-discover them:
 
-- [CODEX.md](/workspace/2026/feat_seq_bigru_residual_cvae/CODEX.md)
-- [CLAUDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/CLAUDE.md)
+- [CODEX.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CODEX.md)
+- [CLAUDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CLAUDE.md)
 
 Those root files should stay short and point here for common context.
 
@@ -21,11 +21,11 @@ Those root files should stay short and point here for common context.
 
 Read only these first:
 
-1. [README.md](/workspace/2026/feat_seq_bigru_residual_cvae/README.md)
-2. [PROJECT_STATUS.md](/workspace/2026/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
-3. [active/WORKING_STATE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
-4. [reference/PROTOCOL.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
-5. [reference/EXPERIMENT_WORKFLOW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
+1. [README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/README.md)
+2. [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
+3. [active/WORKING_STATE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
+4. [reference/PROTOCOL.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
+5. [reference/EXPERIMENT_WORKFLOW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
 
 Add a sixth file only if the task needs it.
 
@@ -112,8 +112,8 @@ Then inspect the latest exp_* and summarize:
 ## Tool-Specific Additions
 
 - Codex-specific behavior:
-  [CODEX.md](/workspace/2026/feat_seq_bigru_residual_cvae/CODEX.md)
+  [CODEX.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CODEX.md)
 - Claude-specific behavior:
-  [CLAUDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/CLAUDE.md)
+  [CLAUDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CLAUDE.md)
 - review-only criteria:
-  [docs/agents/REVIEW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
+  [docs/agents/REVIEW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)

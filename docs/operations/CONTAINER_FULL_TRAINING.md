@@ -12,8 +12,8 @@ Use this runbook when the goal is:
 
 This runbook assumes:
 
-- repo root: `/home/eduardo/cVAe_2026`
-- mounted container workdir: `/workspace/2026/feat_seq_bigru_residual_cvae`
+- repo root: `${VLC_WORKSPACE_ROOT}/cVAe_2026`
+- mounted container workdir: `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`
 - default image: `vlc/tf25-gpu-ready:1`
 - canonical wrapper: `scripts/ops/train.sh`
 
@@ -22,7 +22,7 @@ This runbook assumes:
 From the host clone:
 
 ```bash
-cd /home/eduardo/cVAe_2026
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026
 git status -sb
 ls data/dataset_fullsquare_organized
 ```
@@ -45,7 +45,7 @@ sed -n '1,120p' scripts/ops/run_tf25_gpu.sh
 Preferred launcher:
 
 ```bash
-cd /home/eduardo/cVAe_2026
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026
 bash scripts/ops/run_tf25_gpu.sh
 ```
 
@@ -53,7 +53,7 @@ What this does:
 
 - creates or reuses tmux session `cvae_tf25_gpu`
 - starts container `cvae_tf25_gpu`
-- mounts the repo into `/workspace/2026/feat_seq_bigru_residual_cvae`
+- mounts the repo into `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`
 - sources `scripts/ops/container_bootstrap_python.sh`
 - bootstraps persistent repo-local Python deps into `.pydeps` when needed
 
@@ -91,7 +91,7 @@ nvidia-smi
 Inside the container, from the repo root:
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 bash scripts/ops/train.sh
 ```
 
@@ -116,7 +116,7 @@ Important behavior:
 Full reduced protocol with the sequence family:
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 python -u -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -133,7 +133,7 @@ python -u -m src.protocol.run \
 Full 27-regime universal-twin run:
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 python -u -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -158,7 +158,7 @@ Ctrl-b d
 Re-enter later:
 
 ```bash
-cd /home/eduardo/cVAe_2026
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026
 bash scripts/ops/enter_tf25_gpu.sh
 ```
 
@@ -191,7 +191,7 @@ outputs/exp_YYYYMMDD_HHMMSS/
 First review pass:
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 python scripts/analysis/summarize_experiment.py
 ```
 
@@ -234,7 +234,7 @@ No finished experiment selected by tools:
 From the host:
 
 ```bash
-cd /home/eduardo/cVAe_2026
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026
 bash scripts/ops/stop_tf25_gpu.sh
 ```
 

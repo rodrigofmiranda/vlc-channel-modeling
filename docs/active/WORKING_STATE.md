@@ -8,7 +8,7 @@ start here.
 ## Current Worktree
 
 - active worktree:
-  - `/workspace/2026/feat_seq_bigru_residual_cvae`
+  - `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`
 - active branch:
   - `feat/mdn-g5-recovery`
 - git worktree count:
@@ -409,16 +409,16 @@ Do not reopen:
 
 ## Minimal Read Order
 
-1. [README.md](/workspace/2026/feat_seq_bigru_residual_cvae/README.md)
-2. [PROJECT_STATUS.md](/workspace/2026/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
-3. [reference/PROTOCOL.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
-4. [reference/EXPERIMENT_WORKFLOW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
+1. [README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/README.md)
+2. [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
+3. [reference/PROTOCOL.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
+4. [reference/EXPERIMENT_WORKFLOW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
 
 ## Archived Sources For This Working State
 
 If you need the older detailed notes, they were archived here:
 
-- [archive/active/ACTIVE_CONTEXT_legacy.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/archive/active/ACTIVE_CONTEXT_legacy.md)
-- [archive/active/MDN_G5_RECOVERY_PLAN.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/archive/active/MDN_G5_RECOVERY_PLAN.md)
-- [archive/active/TRAINING_PLAN_legacy.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/archive/active/TRAINING_PLAN_legacy.md)
-- [archive/research/NOISE_DISTRIBUTION_AUDIT.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/archive/research/NOISE_DISTRIBUTION_AUDIT.md)
+- [archive/active/ACTIVE_CONTEXT_legacy.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/archive/active/ACTIVE_CONTEXT_legacy.md)
+- [archive/active/MDN_G5_RECOVERY_PLAN.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/archive/active/MDN_G5_RECOVERY_PLAN.md)
+- [archive/active/TRAINING_PLAN_legacy.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/archive/active/TRAINING_PLAN_legacy.md)
+- [archive/research/NOISE_DISTRIBUTION_AUDIT.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/archive/research/NOISE_DISTRIBUTION_AUDIT.md)

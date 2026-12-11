@@ -6,7 +6,7 @@
 - data de referencia: `2026-04-24`
 - branch local ativa: `feat/mdn-g5-recovery-explore-remote`
 - worktree usado no container:
-  - `/workspace/2026/feat_seq_bigru_residual_cvae`
+  - `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`
 - objetivo atual:
   - melhorar os fails estruturais em `0.8m`, especialmente:
     - `dist_0p8m__curr_100mA`
@@ -97,8 +97,8 @@ Esse preset foi desenhado como:
 
 ```bash
 python3 -m src.protocol.run \
-  --dataset_root /workspace/2026/feat_seq_bigru_residual_cvae/data/dataset_fullsquare_organized \
-  --output_base /workspace/2026/feat_seq_bigru_residual_cvae/outputs \
+  --dataset_root ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/data/dataset_fullsquare_organized \
+  --output_base ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/outputs \
   --train_once_eval_all \
   --protocol configs/protocol_default.json \
   --grid_preset seq_edgegap_targeted_short \
