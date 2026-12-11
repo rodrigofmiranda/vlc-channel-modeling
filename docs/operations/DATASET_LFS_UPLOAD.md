@@ -32,11 +32,11 @@ Use these names inside the repository:
 
 Current real-path copies already organized on this host include:
 
-- `/home/rodrigo/cVAe_2026_full_square/data/dataset_fullsquare_organized`
-- `/home/rodrigo/cVAe_2026_full_square/data/FULL_CIRCLE_2026`
-- `/home/rodrigo/cVAe_2026_full_square/data/16qam`
-- `/home/rodrigo/cVAe_2026_shape_fullcircle/data/FULL_CIRCLE_2026`
-- `/home/rodrigo/cVAe_2026_shape_fullcircle/data/16qam`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/dataset_fullsquare_organized`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/FULL_CIRCLE_2026`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/16qam`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/data/FULL_CIRCLE_2026`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/data/16qam`
 
 ## Recommended Local Copy Flow
 
@@ -46,15 +46,15 @@ Examples:
 
 ```bash
 rsync -a --info=progress2 \
-  /home/rodrigo/cVAe_2026_full_square/data/dataset_fullsquare_organized/ \
+  ${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/dataset_fullsquare_organized/ \
   data/dataset_fullsquare_organized/
 
 rsync -a --info=progress2 \
-  /home/rodrigo/cVAe_2026_full_square/data/FULL_CIRCLE_2026/ \
+  ${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/FULL_CIRCLE_2026/ \
   data/FULL_CIRCLE_2026/
 
 rsync -a --info=progress2 \
-  /home/rodrigo/cVAe_2026_full_square/data/16qam/ \
+  ${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/data/16qam/ \
   data/16qam/
 ```
 

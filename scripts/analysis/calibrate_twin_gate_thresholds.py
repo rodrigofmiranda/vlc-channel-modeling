@@ -15,6 +15,7 @@ statistical decision level rather than an engineering threshold.
 
 from __future__ import annotations
 
+import os
 import argparse
 import json
 import math
@@ -41,16 +42,16 @@ import pandas as pd
 from src.evaluation.validation_summary import TWIN_GATE_THRESHOLDS
 
 POSITIVE_DEFAULTS = [
-    "/home/rodrigo/cVAe_2026/outputs/exp_20260328_153611/tables/summary_by_regime.csv",
-    "/home/rodrigo/cVAe_2026/outputs/exp_20260327_161311/tables/summary_by_regime.csv",
-    "/home/rodrigo/cVAe_2026/outputs/exp_20260327_225213/tables/summary_by_regime.csv",
-    "/home/rodrigo/cVAe_2026/outputs/_recovered_vlc_backup_20260402/exp_20260324_023558/tables/summary_by_regime.csv",
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs/exp_20260328_153611/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs/exp_20260327_161311/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs/exp_20260327_225213/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs/_recovered_vlc_backup_20260402/exp_20260324_023558/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
 ]
 
 NEGATIVE_DEFAULTS = [
-    "/home/rodrigo/cVAe_2026/outputs/exp_20260328_023430/tables/summary_by_regime.csv",
-    "/home/rodrigo/cVAe_2026_shape/outputs/support_ablation/final_full/e2_edge_s27/exp_20260407_211428/tables/summary_by_regime.csv",
-    "/home/rodrigo/cVAe_2026_shape/outputs/support_ablation/final_full_clean/e3c_covsoft_s27/exp_20260408_005942/tables/summary_by_regime.csv",
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026/outputs/exp_20260328_023430/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/support_ablation/final_full/e2_edge_s27/exp_20260407_211428/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    ("__VLC_WORKSPACE_ROOT__/cVAe_2026_shape/outputs/support_ablation/final_full_clean/e3c_covsoft_s27/exp_20260408_005942/tables/summary_by_regime.csv").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
 ]
 
 

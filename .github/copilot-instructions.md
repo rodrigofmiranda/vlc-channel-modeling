@@ -1,4 +1,4 @@
-# Copilot Workspace Instructions – `/workspace/2026`
+# Copilot Workspace Instructions – `${VLC_PROJECT_ROOT}`
 
 ## Big picture
 - This is a PhD-level research repository for a VLC channel **digital twin** centered on a conditional VAE workflow.
@@ -26,7 +26,7 @@ The goal is **distributional fidelity** (not only mean mapping), preserving VLC 
 - Focus on engineering structure, modularization, readability, and reproducibility.
 - Preserve paths and environment variables:
   - `DATASET_ROOT` → dataset path (default points to `data/dataset_fullsquare_organized`)
-  - `OUTPUT_BASE` → `/workspace/2026/outputs`
+  - `OUTPUT_BASE` → `${VLC_PROJECT_ROOT}/outputs`
   - `RUN_ID` optional
 - Preserve run directory layout:
   - `outputs/run_YYYYMMDD_HHMMSS/{models,logs,plots,tables,state_run.json}`

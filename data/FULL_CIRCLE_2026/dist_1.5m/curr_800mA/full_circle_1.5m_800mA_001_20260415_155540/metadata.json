@@ -42,7 +42,7 @@
     "anchor_used": {
       "dist_m": 0.8,
       "curr_mA": 300.0,
-      "path": "C:\\Users\\rodrigo.miranda\\UFSM (rodrigo.miranda@acad.ufsm.br)\\Doutorado\\IA\\1-Data\\Dataraw\\FULL_CIRCLE_ORGANIZED_2026\\dist_0.8m\\curr_300mA\\full_circle_0.8m_300mA_001_20260415_152735"
+      "path": "data/FULL_CIRCLE_2026/dist_0.8m/curr_300mA/full_circle_0.8m_300mA_001_20260415_152735"
     },
     "factor_ref": 3.2387198587481496,
     "normalization": "y_norm = y_sync * factor_ref"

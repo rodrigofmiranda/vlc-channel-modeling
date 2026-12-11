@@ -13,19 +13,19 @@ recente.
 
 ## Fontes canônicas usadas
 
-- [best_compare_large protocol leaderboard](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/protocol_leaderboard.csv)
-- [best_compare_large summary_by_regime](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/summary_by_regime.csv)
-- [best_compare_large winner alias](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/README.md)
-- [best_compare_large 16QAM manifest](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/16qam/sel4_stats_20260423_040529/manifest_all_regimes_eval.csv)
-- [16QAM updated crossline summary](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/_crossline/16qam/crossline_20260423_best_compare_vs_fullcircle/README.md)
-- [16QAM updated crossline summary with legacy clean rerun](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/_crossline/16qam/crossline_20260423_with_legacy_clean/README.md)
-- [output bucket to architecture translation](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/output_bucket_to_architecture_translation_2026-04-23.md)
-- [full circle soft-radial master table](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_circle_soft_radial_master_table_2026-04-22.md)
-- [full circle PROJECT_STATUS 16QAM section](/home/rodrigo/cVAe_2026_shape_fullcircle/PROJECT_STATUS.md)
-- [legacy2025 original protocol leaderboard with failed loader path](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_overnight_20260423_035804/exp_20260423_040105/tables/protocol_leaderboard.csv)
-- [legacy2025 clean rerun launch README](/home/rodrigo/cVAe_2026_full_square/outputs/_launch_logs/legacy2025_clean_rerun_20260423_114751/README.txt)
-- [legacy2025 clean rerun protocol leaderboard](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv)
-- [legacy2025 clean rerun 16QAM manifest](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv)
+- [best_compare_large protocol leaderboard](~/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/protocol_leaderboard.csv)
+- [best_compare_large summary_by_regime](~/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/summary_by_regime.csv)
+- [best_compare_large winner alias](~/cVAe_2026_full_square/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/README.md)
+- [best_compare_large 16QAM manifest](~/cVAe_2026_full_square/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/16qam/sel4_stats_20260423_040529/manifest_all_regimes_eval.csv)
+- [16QAM updated crossline summary](~/cVAe_2026_full_square/outputs/architectures/_crossline/16qam/crossline_20260423_best_compare_vs_fullcircle/README.md)
+- [16QAM updated crossline summary with legacy clean rerun](~/cVAe_2026_full_square/outputs/architectures/_crossline/16qam/crossline_20260423_with_legacy_clean/README.md)
+- [output bucket to architecture translation](~/cVAe_2026_full_square/knowledge/syntheses/output_bucket_to_architecture_translation_2026-04-23.md)
+- [full circle soft-radial master table](~/cVAe_2026_full_square/knowledge/syntheses/full_circle_soft_radial_master_table_2026-04-22.md)
+- [full circle PROJECT_STATUS 16QAM section](~/cVAe_2026_shape_fullcircle/PROJECT_STATUS.md)
+- [legacy2025 original protocol leaderboard with failed loader path](~/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_overnight_20260423_035804/exp_20260423_040105/tables/protocol_leaderboard.csv)
+- [legacy2025 clean rerun launch README](~/cVAe_2026_full_square/outputs/_launch_logs/legacy2025_clean_rerun_20260423_114751/README.txt)
+- [legacy2025 clean rerun protocol leaderboard](~/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv)
+- [legacy2025 clean rerun 16QAM manifest](~/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv)
 
 ## Reading Rule
 

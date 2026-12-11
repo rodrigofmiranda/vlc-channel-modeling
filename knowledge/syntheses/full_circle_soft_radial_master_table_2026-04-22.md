@@ -9,13 +9,13 @@ entire operational chronology again.
 
 ## Sources
 
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
-- [block A training diagnostics](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/train/tables/grid_training_diagnostics.csv)
-- [block B training diagnostics](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/train/tables/grid_training_diagnostics.csv)
-- [block A protocol leaderboard](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/tables/protocol_leaderboard.csv)
-- [block B protocol leaderboard](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/tables/protocol_leaderboard.csv)
-- [direct rerun `soft_rinf_local_bs8192`](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_bs8192_100k/exp_20260421_234723/tables/protocol_leaderboard.csv)
-- [direct rerun `soft_rinf_local_tail98`](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_tail98_100k/exp_20260421_234724/tables/protocol_leaderboard.csv)
+- [FULL_CIRCLE_EXECUTION_PLAN](~/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [block A training diagnostics](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/train/tables/grid_training_diagnostics.csv)
+- [block B training diagnostics](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/train/tables/grid_training_diagnostics.csv)
+- [block A protocol leaderboard](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/tables/protocol_leaderboard.csv)
+- [block B protocol leaderboard](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/tables/protocol_leaderboard.csv)
+- [direct rerun `soft_rinf_local_bs8192`](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_bs8192_100k/exp_20260421_234723/tables/protocol_leaderboard.csv)
+- [direct rerun `soft_rinf_local_tail98`](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_tail98_100k/exp_20260421_234724/tables/protocol_leaderboard.csv)
 
 ## Reading Rule
 
@@ -41,9 +41,9 @@ entire operational chronology again.
 Artifacts:
 
 - training diagnostics:
-  [grid_training_diagnostics.csv](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/train/tables/grid_training_diagnostics.csv)
+  [grid_training_diagnostics.csv](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/train/tables/grid_training_diagnostics.csv)
 - full protocol:
-  [protocol_leaderboard.csv](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/tables/protocol_leaderboard.csv)
+  [protocol_leaderboard.csv](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256/tables/protocol_leaderboard.csv)
 
 Training-side ranking:
 
@@ -80,9 +80,9 @@ Interpretation:
 Artifacts:
 
 - training diagnostics:
-  [grid_training_diagnostics.csv](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/train/tables/grid_training_diagnostics.csv)
+  [grid_training_diagnostics.csv](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/train/tables/grid_training_diagnostics.csv)
 - initial full protocol:
-  [protocol_leaderboard.csv](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/tables/protocol_leaderboard.csv)
+  [protocol_leaderboard.csv](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260420_233254_soft_radial_block_b_100k/exp_20260420_233257/tables/protocol_leaderboard.csv)
 
 Training-side ranking:
 
@@ -109,8 +109,8 @@ Interpretation:
 
 Artifacts:
 
-- [direct `bs8192` rerun leaderboard](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_bs8192_100k/exp_20260421_234723/tables/protocol_leaderboard.csv)
-- [direct `tail98` rerun leaderboard](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_tail98_100k/exp_20260421_234724/tables/protocol_leaderboard.csv)
+- [direct `bs8192` rerun leaderboard](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_bs8192_100k/exp_20260421_234723/tables/protocol_leaderboard.csv)
+- [direct `tail98` rerun leaderboard](~/cVAe_2026_shape_fullcircle/outputs/full_circle/20260421_234722_soft_radial_resolve_tail98_100k/exp_20260421_234724/tables/protocol_leaderboard.csv)
 
 Resolved answers:
 
