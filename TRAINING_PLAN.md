@@ -284,7 +284,7 @@ python scripts/check_kurt_pred.py \
 
 Roteiro operacional:
 
-- [docs/DIAGNOSTIC_CHECKLIST.md](/workspace/2026/docs/DIAGNOSTIC_CHECKLIST.md)
+- [docs/DIAGNOSTIC_CHECKLIST.md](${VLC_PROJECT_ROOT}/docs/DIAGNOSTIC_CHECKLIST.md)
 
 ## 8. Leitura do run pivo de referencia
 
@@ -351,7 +351,7 @@ Mudancas estruturais candidatas so entram depois disso:
 
 ## 11. Documentos complementares
 
-- [PROJECT_STATUS.md](/workspace/2026/PROJECT_STATUS.md)
-- [docs/DIAGNOSTIC_CHECKLIST.md](/workspace/2026/docs/DIAGNOSTIC_CHECKLIST.md)
-- [docs/PROTOCOL.md](/workspace/2026/docs/PROTOCOL.md)
-- [docs/MODELING_ASSUMPTIONS.md](/workspace/2026/docs/MODELING_ASSUMPTIONS.md)
+- [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/PROJECT_STATUS.md)
+- [docs/DIAGNOSTIC_CHECKLIST.md](${VLC_PROJECT_ROOT}/docs/DIAGNOSTIC_CHECKLIST.md)
+- [docs/PROTOCOL.md](${VLC_PROJECT_ROOT}/docs/PROTOCOL.md)
+- [docs/MODELING_ASSUMPTIONS.md](${VLC_PROJECT_ROOT}/docs/MODELING_ASSUMPTIONS.md)

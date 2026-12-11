@@ -55,8 +55,8 @@ The full map of public branches is in [docs/BRANCH_GUIDE.md](docs/BRANCH_GUIDE.m
 To copy the current active remote work into a fresh local clone:
 
 ```bash
-git clone https://github.com/rodrigofmiranda/cVAe_2026.git
-cd cVAe_2026
+git clone https://github.com/rodrigofmiranda/vlc-channel-modeling.git
+cd vlc-channel-modeling
 git fetch --all --prune
 git switch feat/mdn-g5-recovery-explore-remote
 git lfs install --local
