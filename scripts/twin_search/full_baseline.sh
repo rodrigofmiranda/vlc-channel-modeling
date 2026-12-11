@@ -5,12 +5,12 @@
 set -uo pipefail
 
 THRESH=-4.6; MAX_TRIES=6
-BASE=/home/rodrigo/repro_c622/twin_search
-INNER=/home/rodrigo/repro_c622/inner_variant.sh
-PARSE2=/home/rodrigo/repro_c622/parse_min2.py
+BASE=${VLC_WORKSPACE_ROOT:-$HOME}/repro_c622/twin_search
+INNER=${VLC_WORKSPACE_ROOT:-$HOME}/repro_c622/inner_variant.sh
+PARSE2=${VLC_WORKSPACE_ROOT:-$HOME}/repro_c622/parse_min2.py
 STATUS="$BASE/fullbase_status.log"
-CLONE=/home/rodrigo/cvae_repro_141943
-PSRC=/home/rodrigo/cvae_det/src
+CLONE=${VLC_WORKSPACE_ROOT:-$HOME}/cvae_repro_141943
+PSRC=${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/src
 mkdir -p "$BASE"
 log(){ echo "$(date -u +%FT%TZ) $*" >> "$STATUS"; echo "$*"; }
 

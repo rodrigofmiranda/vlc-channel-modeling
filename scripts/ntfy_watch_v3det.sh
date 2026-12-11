@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Detached watcher: notifies ntfy.sh/projeto_vlc_ia when the V3 deterministic
+# Detached watcher: notifies the configured notification endpoint when the V3 deterministic
 # run finishes (leaderboard written) or the container exits unexpectedly.
 set -u
-TOPIC="projeto_vlc_ia"
+
 NAME="cvae_v3_s39b_det"
-BASE="/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_det_20260610"
+BASE="${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_det_20260610"
 LOG="$BASE/run.log"
 
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/$TOPIC" >/dev/null 2>&1; }
+send() { [ -z "${VLC_NTFY_URL:-}" ] || curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 while true; do
   CSV=$(find "$BASE" -path '*tables/protocol_leaderboard.csv' 2>/dev/null | head -1)

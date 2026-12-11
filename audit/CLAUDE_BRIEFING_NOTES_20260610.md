@@ -9,7 +9,7 @@ Claude later.
 
 Primary V3 global model re-eval with stat tests:
 
-- run: `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_eval_stat_20260610/exp_20260610_154921`
+- run: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_eval_stat_20260610/exp_20260610_154921`
 - timestamp: `2026-06-10T15:49:21` to `2026-06-10T15:58:18`
 - commit: `40162c300d375022a0276df494457dff2bf6e2ad`
 - reused model from: `outputs/v3_fullsquare_s39b_det_20260610/exp_20260610_032448/train`
@@ -56,7 +56,7 @@ So the V3 G6 collapse is not a simple missing-column bug.
 Rodrigo remembered correctly: the older/canonical FULLSQUARE methodology split
 G6 out of the main validation status.
 
-Evidence in `/home/rodrigo/cVAe_2026_full_square`:
+Evidence in `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square`:
 
 - `src/evaluation/validation_summary.py`
   - `_validation_status(...)` uses `G1..G5`
@@ -97,7 +97,7 @@ Suggested language:
 
 Exp 2 isolation run completed:
 
-- run: `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_iso_0p75m_s39b_det_20260610/exp_20260610_185747`
+- run: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3_iso_0p75m_s39b_det_20260610/exp_20260610_185747`
 - timestamp: `2026-06-10T18:57:47` to `2026-06-10T20:23:53`
 - commit: `40162c300d375022a0276df494457dff2bf6e2ad`
 - seed: 33
@@ -123,7 +123,7 @@ gates. G6 is harsh, but G5/G3 still show real structure issues.
 The G6-aligned loss experiment is running:
 
 - container: `cvae_v3_g6a`
-- output: `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3g6_aligned_det_20260610`
+- output: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3g6_aligned_det_20260610`
 - run: `exp_20260610_202554`
 - commit: `53e4195e75b841f47526ce88a7a57adb8da4680f`
 - started: `2026-06-10T20:25:54`
@@ -145,37 +145,37 @@ Important caveat for Claude:
 
 Canonical local repos after cleanup:
 
-- `/home/rodrigo/cVAe_2026_full_square`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square`
   - FULLSQUARE methodology/data/artifact workspace.
   - Use for G1-G5/G6 split, older V2 methodology, MDN-return consolidation, and
     architecture buckets.
-- `/home/rodrigo/cVAe_2026_full_circle`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle`
   - FULLCIRCLE support-geometry/16QAM architecture comparison workspace.
   - The old `cVAe_2026_shape_fullcircle` checkout was consolidated here and
     removed.
-- `/home/rodrigo/cVAe_2026_full_square_v3det`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det`
   - current V3 deterministic/full-square experiment workspace.
-- `/home/rodrigo/eduardo_cVAe_2026_audit`
+- `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit`
   - canonical Eduardo/V2 audit checkout.
   - as of 2026-06-11, it also contains the former
     `cvae_repro_141943` audit and reproduction outputs.
-  - the old top-level `/home/rodrigo/cvae_repro_141943` symlink was removed, so
+  - the old top-level `${VLC_WORKSPACE_ROOT}/cvae_repro_141943` symlink was removed, so
     this is the only folder for that line.
-- `/home/rodrigo/TESE`
-  - thesis-writing workspace. The old `/home/rodrigo/Tese` name was normalized
+- `${VLC_WORKSPACE_ROOT}/TESE`
+  - thesis-writing workspace. The old `${VLC_WORKSPACE_ROOT}/Tese` name was normalized
     to uppercase `TESE`.
-- `/home/rodrigo/1-Data`
+- `${VLC_WORKSPACE_ROOT}/1-Data`
   - official shared dataset workspace.
-  - the temporary `/home/rodrigo/data` root was removed on 2026-06-11 after
+  - the temporary `${VLC_WORKSPACE_ROOT}/data` root was removed on 2026-06-11 after
     comparison against this official tree.
   - official processed datasets live under `Dataset/`: `FULLSQUARE_2026`,
     `FULL_CIRCLE_2026`, `16QAM_DATASET_2026`, and `V3`.
   - repo-local `data` paths in full-square, full-circle, V3det, and Eduardo
-    audit point to `/home/rodrigo/1-Data/compat/cvae_data`.
+    audit point to `${VLC_WORKSPACE_ROOT}/1-Data/compat/cvae_data`.
   - that compatibility layer preserves old names such as
     `dataset_fullsquare_organized` and `16qam`, while resolving to the official
     dataset names.
-- `/home/rodrigo/knowledge`
+- `${VLC_WORKSPACE_ROOT}/knowledge`
   - canonical shared literature/notes/syntheses workspace.
   - consolidated from duplicated `knowledge/` trees in `cVAe_2026_full_square`
     and `cVAe_2026_full_circle`.
@@ -189,14 +189,14 @@ Cleanups already done:
     `codex clean cVAe_2026_full_square worktree 2026-06-10`
   - current expected status includes only the tracked deletion:
     `D docs/revisao_tecnica_cvae_vlc.docx`
-  - that file was moved to `/home/rodrigo/TESE/09_anexos/revisao_tecnica_cvae_vlc.docx`
+  - that file was moved to `${VLC_WORKSPACE_ROOT}/TESE/09_anexos/revisao_tecnica_cvae_vlc.docx`
   - expected after knowledge dedupe:
     - tracked `knowledge/...` files appear deleted
-    - `knowledge` appears as an untracked symlink to `/home/rodrigo/knowledge`
+    - `knowledge` appears as an untracked symlink to `${VLC_WORKSPACE_ROOT}/knowledge`
   - expected after data dedupe:
     - tracked `data/...` files appear deleted
     - `data` appears as an untracked symlink to
-      `/home/rodrigo/1-Data/compat/cvae_data`
+      `${VLC_WORKSPACE_ROOT}/1-Data/compat/cvae_data`
 - `cVAe_2026_full_circle`
   - dirty worktree was stashed before migration:
     `codex clean cVAe_2026_full_circle before shape_fullcircle migration 2026-06-10`
@@ -206,35 +206,35 @@ Cleanups already done:
     into `TESE`
   - expected after knowledge dedupe:
     - tracked `knowledge/...` files appear deleted
-    - `knowledge` appears as an untracked symlink to `/home/rodrigo/knowledge`
+    - `knowledge` appears as an untracked symlink to `${VLC_WORKSPACE_ROOT}/knowledge`
   - expected after data dedupe:
     - tracked `data/...` files appear deleted
     - `data` appears as an untracked symlink to
-      `/home/rodrigo/1-Data/compat/cvae_data`
+      `${VLC_WORKSPACE_ROOT}/1-Data/compat/cvae_data`
 - `cVAe_2026_shape_fullcircle`
-  - outputs and analysis were moved into `/home/rodrigo/cVAe_2026_full_circle`
+  - outputs and analysis were moved into `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle`
   - old checkout was removed
   - old docs may still mention this path; translate mentally to
-    `/home/rodrigo/cVAe_2026_full_circle`
+    `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle`
 - `cVAe_2026_mdn_return`
   - was not a third geometry; it was a detached FULLSQUARE MDN-return line
-  - useful outputs were moved into `/home/rodrigo/cVAe_2026_full_square`
+  - useful outputs were moved into `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square`
   - old checkout was removed
   - branch/history preserved in full-square as:
     `archive/mdn-return-20260416` at `dc1cb53`
   - branch plus dirty-worktree stash preserved as:
-    `/home/rodrigo/cVAe_2026_full_square/outputs/architectures/mdn_return/_repo_archive/mdn_return_research_branch_and_stash_20260610.bundle`
+    `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/mdn_return/_repo_archive/mdn_return_research_branch_and_stash_20260610.bundle`
 - `cvae_repro_141943`
-  - was consolidated into `/home/rodrigo/eduardo_cVAe_2026_audit` on
+  - was consolidated into `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit` on
     2026-06-11.
   - the old top-level path was removed after consolidation; only
-    `/home/rodrigo/eduardo_cVAe_2026_audit` remains.
+    `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit` remains.
   - former `audit/` lives at
-    `/home/rodrigo/eduardo_cVAe_2026_audit/audit/repro_141943/repro_workspace_audit/`.
+    `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit/audit/repro_141943/repro_workspace_audit/`.
   - former repro outputs were moved into
-    `/home/rodrigo/eduardo_cVAe_2026_audit/outputs/`.
+    `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit/outputs/`.
   - source/config/docs snapshot from the non-Git repro workspace is preserved at
-    `/home/rodrigo/eduardo_cVAe_2026_audit/audit/repro_141943/_repo_archive/cvae_repro_141943_source_config_snapshot_20260611.tar.gz`.
+    `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit/audit/repro_141943/_repo_archive/cvae_repro_141943_source_config_snapshot_20260611.tar.gz`.
   - expected Eduardo audit `git status` is now noisy: it includes pre-existing
     modified/unknown code/docs plus tracked deletions under `data/`, `knowledge/`,
     and `docs/revisao_tecnica_cvae_vlc.docx`; those deletions correspond to the
@@ -242,28 +242,28 @@ Cleanups already done:
 
 Do not look for active work in the removed folders:
 
-- `/home/rodrigo/cVAe_2026_shape_fullcircle`
-- `/home/rodrigo/cVAe_2026_mdn_return`
-- `/home/rodrigo/Tese`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
+- `${VLC_WORKSPACE_ROOT}/Tese`
 
-Do not look for `/home/rodrigo/cvae_repro_141943`; it was removed after its
+Do not look for `${VLC_WORKSPACE_ROOT}/cvae_repro_141943`; it was removed after its
 content was consolidated into the Eduardo audit checkout.
 
 Do not treat the old `knowledge/` trees in `full_square` and `full_circle` as
-separate sources anymore. Use `/home/rodrigo/knowledge` for shared literature,
+separate sources anymore. Use `${VLC_WORKSPACE_ROOT}/knowledge` for shared literature,
 notes, and syntheses.
 
 Do not treat old repo-local `data/` trees as separate dataset copies anymore.
-Use `/home/rodrigo/1-Data`; the repo-local `data` paths are symlinks to
-`/home/rodrigo/1-Data/compat/cvae_data` for compatibility.
+Use `${VLC_WORKSPACE_ROOT}/1-Data`; the repo-local `data` paths are symlinks to
+`${VLC_WORKSPACE_ROOT}/1-Data/compat/cvae_data` for compatibility.
 
 For the Eduardo/141943 line, `data/16qam` now resolves to the official
-`/home/rodrigo/1-Data/Dataset/16QAM_DATASET_2026` through that compatibility
+`${VLC_WORKSPACE_ROOT}/1-Data/Dataset/16QAM_DATASET_2026` through that compatibility
 layer.
 
 ## Architecture Buckets After Reorganization
 
-In `/home/rodrigo/cVAe_2026_full_square/outputs/architectures`:
+In `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures`:
 
 - `mdn_return/S35C_fast_e64_base/`
   - `fullsquare/`: original S35 FULLSQUARE training/eval artifacts
@@ -274,7 +274,7 @@ In `/home/rodrigo/cVAe_2026_full_square/outputs/architectures`:
 - `comparative/best_compare_large/...`
 - `_crossline/16qam/...`
 
-In `/home/rodrigo/cVAe_2026_full_circle/outputs/architectures`:
+In `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/architectures`:
 
 - `clean_baseline/S27cov_fc_clean_lc0p25_t0p03_lat10/16qam/`
 - `disk_geom3/S27cov_lc0p25_tail95_t0p03_disk_geom3_bs8192/16qam/`
@@ -284,7 +284,7 @@ In `/home/rodrigo/cVAe_2026_full_circle/outputs/architectures`:
 
 ## Run And Architecture Anchors
 
-Always consult `/home/rodrigo/ai_workflow/EXPERIMENT_RESULTS.csv` and
+Always consult `${VLC_WORKSPACE_ROOT}/ai_workflow/EXPERIMENT_RESULTS.csv` and
 `EXPERIMENT_HISTORY.md` before proposing a new run. The local skill
 `vlc-cvae-research` was updated with the current project map.
 
@@ -292,7 +292,7 @@ Always consult `/home/rodrigo/ai_workflow/EXPERIMENT_RESULTS.csv` and
 
 Canonical Eduardo S39B anchor:
 
-- run: `/home/rodrigo/eduardo_cVAe_2026_audit/outputs/exp_20260427_141943`
+- run: `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit/outputs/exp_20260427_141943`
 - tag: `S39B_edgegap_lowlr_all08_w18_p120`
 - architecture: `seq_bigru_residual`, MDN
 - result: `10/12`
@@ -305,7 +305,7 @@ Canonical Eduardo S39B anchor:
 
 Local full-square S39B reproduction:
 
-- run: `/home/rodrigo/cVAe_2026_full_square/outputs/parent_s39b_repro_141943_20260527_train/exp_20260527_221226`
+- run: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/parent_s39b_repro_141943_20260527_train/exp_20260527_221226`
 - result: `10/12`
 - gates: `G1=10`, `G2=10`, `G3=10`, `G4=12`, `G5=10`, `G6=4`
 - failures:
@@ -316,7 +316,7 @@ Local full-square S39B reproduction:
 
 S38D edge-gap recovery:
 
-- run: `/home/rodrigo/cVAe_2026_full_square/outputs/parent_s38d_repro_20260526_train/exp_20260526_220848`
+- run: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/parent_s38d_repro_20260526_train/exp_20260526_220848`
 - result: `9/12`
 - gates: `G1=9`, `G2=9`, `G3=9`, `G4=12`, `G5=10`, `G6=8`
 - failures:
@@ -326,7 +326,7 @@ S38D edge-gap recovery:
 
 MDN-return S35C after consolidation:
 
-- run: `/home/rodrigo/cVAe_2026_full_square/outputs/architectures/mdn_return/S35C_fast_e64_base/fullsquare/20260416_204133_seq_cond_embed_fast_stage1_100k/exp_20260416_204135`
+- run: `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/mdn_return/S35C_fast_e64_base/fullsquare/20260416_204133_seq_cond_embed_fast_stage1_100k/exp_20260416_204135`
 - tag: `S35C_fast_e64_base`
 - result under conservative current status: `7/12`
 - gates: `G1=12`, `G2=12`, `G3=12`, `G4=12`, `G5=12`, `G6=7`
@@ -347,7 +347,7 @@ Clean Full Circle line:
 - clean line is weak overall: historical reads include `1/12`, `2/12`, and
   `5/12`.
 - example run:
-  `/home/rodrigo/cVAe_2026_full_circle/outputs/full_circle/20260417_115140_clean_bs8192_lat10_100k_split_a/exp_20260417_115142`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/full_circle/20260417_115140_clean_bs8192_lat10_100k_split_a/exp_20260417_115142`
 - result: `2/12`
 - gates: `G1=7`, `G2=2`, `G3=7`, `G4=10`, `G5=8`, `G6=8`
 - reading: this is the honest clean baseline. Do not promote Full Circle just
@@ -356,7 +356,7 @@ Clean Full Circle line:
 Disk/geometry-biased Full Circle:
 
 - run:
-  `/home/rodrigo/cVAe_2026_full_circle/outputs/full_circle/g2_shortlist_100k/exp_20260416_120619`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/full_circle/g2_shortlist_100k/exp_20260416_120619`
 - tag: `S27cov_lc0p25_tail95_t0p03_disk_geom3`
 - result: `7/12`
 - gates: `G1=9`, `G2=8`, `G3=9`, `G4=11`, `G5=8`, `G6=10`
@@ -365,7 +365,7 @@ Disk/geometry-biased Full Circle:
 Disk/geometry-biased bs8192/lat10:
 
 - run:
-  `/home/rodrigo/cVAe_2026_full_circle/outputs/full_circle/disk_bs8192_lat10_100k_split_a/exp_20260416_165643`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/full_circle/disk_bs8192_lat10_100k_split_a/exp_20260416_165643`
 - tag: `S27cov_lc0p25_tail95_t0p03_disk_geom3_bs8192`
 - result: `8/12`
 - gates: `G1=8`, `G2=8`, `G3=8`, `G4=11`, `G5=10`, `G6=9`
@@ -375,7 +375,7 @@ Disk/geometry-biased bs8192/lat10:
 Soft radial compromise:
 
 - run:
-  `/home/rodrigo/cVAe_2026_full_circle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/full_circle/20260420_233254_soft_radial_block_a_100k/exp_20260420_233256`
 - tag: `S27cov_fc_soft_rinf_local_lat10_a1p50_tau0p80_wmax3p0`
 - result: `6/12`
 - gates: `G1=7`, `G2=6`, `G3=8`, `G4=11`, `G5=8`, `G6=8`
@@ -385,7 +385,7 @@ Soft radial compromise:
 Full Circle seq baseline / architecture comparison:
 
 - run:
-  `/home/rodrigo/cVAe_2026_full_circle/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/full_circle_dataset/mirror_fullsquare_16qam_best_20260425_1835/exp_20260425_183444`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_circle/outputs/architectures/seq_bigru_residual/S2seq_W7_h64_lat4_b0p003_lmmd0p5_fb0p10_lr0p0003_L128-256-512/full_circle_dataset/mirror_fullsquare_16qam_best_20260425_1835/exp_20260425_183444`
 - result: `8/12`
 - gates: `G1=9`, `G2=9`, `G3=9`, `G4=12`, `G5=8`, `G6=9`
 - failures:
@@ -401,9 +401,9 @@ Full Circle seq baseline / architecture comparison:
 V3 global S39B deterministic training and G6 re-eval:
 
 - training run:
-  `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_det_20260610/exp_20260610_032448`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_det_20260610/exp_20260610_032448`
 - stat re-eval:
-  `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_eval_stat_20260610/exp_20260610_154921`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3_fullsquare_s39b_eval_stat_20260610/exp_20260610_154921`
 - conservative current status: `1/12`
 - main twin read (`G1..G5`): `9/12`
 - structural `G1..G5` failures are `0.75m/300`, `0.75m/500`, `0.75m/700`
@@ -412,7 +412,7 @@ V3 global S39B deterministic training and G6 re-eval:
 V3 0.75m specialist:
 
 - run:
-  `/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3_iso_0p75m_s39b_det_20260610/exp_20260610_185747`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/outputs/v3_iso_0p75m_s39b_det_20260610/exp_20260610_185747`
 - conservative current status: `0/4`
 - main twin read (`G1..G5`): `1/4`
 - reading: near-field problem is not only inter-regime conflict; G5/G3 remain
@@ -420,8 +420,8 @@ V3 0.75m specialist:
 
 ## Full-Square Knowledge To Use
 
-Use `/home/rodrigo/cVAe_2026_full_square` as the methodology/code reference and
-`/home/rodrigo/knowledge` as the shared literature/synthesis reference, not as a
+Use `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square` as the methodology/code reference and
+`${VLC_WORKSPACE_ROOT}/knowledge` as the shared literature/synthesis reference, not as a
 direct numeric baseline for V3.
 
 Read order:
@@ -429,9 +429,9 @@ Read order:
 1. `docs/agents/CONTEXT_CAPSULE.md`
 2. `docs/active/WORKING_STATE.md`
 3. `docs/reference/PROTOCOL.md`
-4. `/home/rodrigo/knowledge/syntheses/gate_validation_audit_2026-04-11.md`
-5. `/home/rodrigo/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md`
-6. `/home/rodrigo/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md`
+4. `${VLC_WORKSPACE_ROOT}/knowledge/syntheses/gate_validation_audit_2026-04-11.md`
+5. `${VLC_WORKSPACE_ROOT}/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md`
+6. `${VLC_WORKSPACE_ROOT}/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md`
 
 Important V2 lesson:
 
@@ -447,11 +447,11 @@ Important V2 lesson:
 When Claude is ready to change code, the least invasive patch is to port the
 FULLSQUARE split from:
 
-- `/home/rodrigo/cVAe_2026_full_square/src/evaluation/validation_summary.py`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/src/evaluation/validation_summary.py`
 
 into:
 
-- `/home/rodrigo/cVAe_2026_full_square_v3det/src/evaluation/validation_summary.py`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square_v3det/src/evaluation/validation_summary.py`
 
 Then regenerate/backfill the V3 summary/leaderboard without retraining, so we
 can report both:
@@ -467,12 +467,12 @@ Short version to hand him:
 1. Organization is now canonicalized:
    - two geometry repos: `cVAe_2026_full_square`, `cVAe_2026_full_circle`
    - current V3 repo: `cVAe_2026_full_square_v3det`
-   - Eduardo/V2 audit: `/home/rodrigo/eduardo_cVAe_2026_audit`
-   - `/home/rodrigo/cvae_repro_141943` was consolidated and removed; use the
+   - Eduardo/V2 audit: `${VLC_WORKSPACE_ROOT}/eduardo_cVAe_2026_audit`
+   - `${VLC_WORKSPACE_ROOT}/cvae_repro_141943` was consolidated and removed; use the
      Eduardo audit path.
-   - thesis docs: `/home/rodrigo/TESE`
-   - shared data: `/home/rodrigo/1-Data`
-   - shared knowledge: `/home/rodrigo/knowledge`
+   - thesis docs: `${VLC_WORKSPACE_ROOT}/TESE`
+   - shared data: `${VLC_WORKSPACE_ROOT}/1-Data`
+   - shared knowledge: `${VLC_WORKSPACE_ROOT}/knowledge`
    - old detached folders `shape_fullcircle`, `mdn_return`, and the standalone
      `cvae_repro_141943` workspace were consolidated.
 2. Do not interpret V3 as `1/12` without the split:

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 OUT=outputs/v3_s35cg6a_full_20260612
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+send() { curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 while docker ps --format '{{.Names}}' 2>/dev/null | grep -qx cvae_v3_s35cg6a_fulleval; do sleep 300; done
 RES=$(python3 - "$REPO/$OUT" <<'PY'
 import csv, glob, sys

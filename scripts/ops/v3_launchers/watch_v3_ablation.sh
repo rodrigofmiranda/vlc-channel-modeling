@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 BUCKET=outputs/v3_campaign_reduced_20260611
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+send() { curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 leg_result() {
   python3 - "$1" <<'PY'
 import csv, glob, sys

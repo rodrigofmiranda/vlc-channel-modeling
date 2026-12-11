@@ -12,20 +12,20 @@ run_one() { # tag DET ENV OPDET SETSEED
     -e CVAE_DETERMINISTIC="$det" -e CVAE_DET_ENV="$envf" -e CVAE_DET_OPDET="$opdet" -e CVAE_DET_SETSEED="$setseed" \
     -e REPRO_OUT_SUBDIR="demo_$tag" -e REPRO_MAX_EPOCHS="$EP" \
     -u "$(id -u):$(id -g)" \
-    -v /home/eduardo/cVAe_2026:/workspace/2026/feat_seq_bigru_residual_cvae \
-    -v /home/rodrigo/cvae_det/src:/workspace/2026/feat_seq_bigru_residual_cvae/src:ro \
-    -v /home/rodrigo/cvae_det_out:/workspace/repro_outputs \
+    -v ${VLC_REFERENCE_WORKSPACE_ROOT:-${VLC_WORKSPACE_ROOT:-$HOME}}/cVAe_2026:/workspace/2026/feat_seq_bigru_residual_cvae \
+    -v ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/src:/workspace/2026/feat_seq_bigru_residual_cvae/src:ro \
+    -v ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out:/workspace/repro_outputs \
     -w /workspace/2026/feat_seq_bigru_residual_cvae \
-    --entrypoint bash vlc/tf25-gpu-ready:1 -lc "$(cat /home/rodrigo/cvae_det/demo_inner.sh)" \
-    > "/home/rodrigo/cvae_det_out/demo_$tag.log" 2>&1
+    --entrypoint bash vlc/tf25-gpu-ready:1 -lc "$(cat ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/demo_inner.sh)" \
+    > "${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out/demo_$tag.log" 2>&1
   echo "  $tag rc=$?"
 }
-rm -rf /home/rodrigo/cvae_det_out/demo_ndet_a /home/rodrigo/cvae_det_out/demo_ndet_b \
-       /home/rodrigo/cvae_det_out/demo_det_a /home/rodrigo/cvae_det_out/demo_det_b
+rm -rf ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out/demo_ndet_a ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out/demo_ndet_b \
+       ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out/demo_det_a ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det_out/demo_det_b
 run_one ndet_a 0 1 0 0
 run_one ndet_b 0 1 0 0
 run_one det_a  1 1 0 0
 run_one det_b  1 1 0 0
 echo "=== COMPARISON ==="
-python3 /home/rodrigo/cvae_det/compare.py
+python3 ${VLC_WORKSPACE_ROOT:-$HOME}/cvae_det/compare.py
 echo "DEMO_DONE"

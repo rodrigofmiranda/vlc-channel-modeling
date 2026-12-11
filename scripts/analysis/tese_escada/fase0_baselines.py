@@ -39,7 +39,7 @@ from scripts.analysis.compute_ber import qam_ber
 
 # ----------------------- CONFIG CONGELADA (pré-registro) -----------------------
 RUN_ID = "TESE-F0-FC-1p0m-400mA-v1"
-DATA = "/home/rodrigo/1-Data/Dataset/V3"
+DATA = ("__VLC_WORKSPACE_ROOT__/1-Data/Dataset/V3").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
 REGIME = "dist_1.0m/curr_400mA/full_circle_1.0m_400mA_001_20260608_155858/IQ_data"
 FC_DIR = f"{DATA}/FULL_CIRCLE_2026_V3_ORGANIZED/{REGIME}"
 QAM_DIRS = {
@@ -52,7 +52,7 @@ FRAC = (0.70, 0.15, 0.15)
 SEEDS = [7, 21, 33, 42, 79]
 COV_DRAWS = 50            # nº de amostras MC p/ coverage
 MMD_SUB = 5000           # subamostra p/ MMD
-OUT_BASE = Path("/home/rodrigo/comparison_v3/tese_escada/fase0")
+OUT_BASE = Path(("__VLC_WORKSPACE_ROOT__/comparison_v3/tese_escada/fase0").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))))
 GATE_KEYS = {            # métrica -> threshold da régua-V3
     "rel_evm_error": TWIN_GATE_THRESHOLDS["rel_evm_error"],
     "rel_snr_error": TWIN_GATE_THRESHOLDS["rel_snr_error"],
@@ -267,7 +267,7 @@ def main():
     (out / "model_parameters.json").write_text(json.dumps(params, indent=2))
     (out / "split.json").write_text(json.dumps({"N": N, **{k: list(v) for k, v in sp.items()}, "gap": GAP, "frac": FRAC}, indent=2))
     try:
-        commit = subprocess.check_output(["git", "-C", "/home/rodrigo/cVAe_2026_full_square_v3det", "rev-parse", "HEAD"]).decode().strip()
+        commit = subprocess.check_output(["git", "-C", ("__VLC_WORKSPACE_ROOT__/cVAe_2026_full_square_v3det").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))), "rev-parse", "HEAD"]).decode().strip()
     except Exception:
         commit = "unknown"
     (out / "manifest.json").write_text(json.dumps({

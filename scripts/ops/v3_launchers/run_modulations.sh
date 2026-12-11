@@ -6,10 +6,10 @@
 # Gera UMA figura por tipo (ber_comparison.png / ber_fidelity.png, + _adaptive).
 # Escreve em comparison_v3/modulations/ (scratch coletado pelo macro) e avisa no ntfy.
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 WORKDIR=/workspace/2026/feat_seq_bigru_residual_cvae
-DEST=/home/rodrigo/comparison_v3/modulations
-send(){ curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+DEST=${VLC_WORKSPACE_ROOT:-$HOME}/comparison_v3/modulations
+send(){ curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 mkdir -p "$DEST"
 
 FS_MODEL=outputs/v3fs_crossdist_20260613/exp_20260613_205805/train
@@ -24,8 +24,8 @@ docker run --rm --name cvae_modulations \
   --memory=22g --memory-swap=22g \
   -v /etc/passwd:/etc/passwd:ro -v /etc/group:/etc/group:ro \
   -v "$REPO":"$WORKDIR" \
-  -v /home/rodrigo/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
-  -v /home/rodrigo/1-Data:/data:ro \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/1-Data:/data:ro \
   -w "$WORKDIR" \
   --entrypoint bash vlc/tf25-gpu-ready:1 -lc '
     source scripts/ops/container_bootstrap_python.sh 2>/dev/null || true
@@ -54,7 +54,7 @@ docker run --rm --name cvae_modulations \
       --dir outputs/v3_modulations \
       --out outputs/v3_modulations/ber_fidelity.png \
       --title "Fidelidade de BER (Discrepância Absoluta contra o Real) — todas as distâncias (inferência)"
-  ' > /home/rodrigo/run_modulations.log 2>&1
+  ' > ${VLC_WORKSPACE_ROOT:-$HOME}/run_modulations.log 2>&1
 
 cp -r "$REPO/outputs/v3_modulations/." "$DEST/" 2>/dev/null
 N=$(find "$DEST" -name "ber_table_*.csv" 2>/dev/null | wc -l)

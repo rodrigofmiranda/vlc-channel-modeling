@@ -2,12 +2,12 @@
 # Guard de prioridade: o E1 (cvae_v3fc_e1gauss) manda. Quando o braço HEAVY do E1
 # começar (GRID 2/ ou tag _heavy_ no log), para a réplica seed7 (descartável) p/
 # liberar a GPU ao experimento de controle. Se a réplica terminar antes, só avisa.
-# Detached (setsid nohup) p/ sobreviver a cortes do harness. NÃO toca no eduardo.
+# Detached (setsid nohup) p/ sobreviver a cortes do harness. NÃO toca no outro job.
 set -u
-TOPIC=projeto_vlc_ia
-E1_LOG=/home/rodrigo/cVAe_2026_full_square_v3det/outputs/v3fc_e1gauss_20260617/run_train.log
+
+E1_LOG=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det/outputs/v3fc_e1gauss_20260617/run_train.log
 REP=cvae_v3fc_e1gauss_s7
-send(){ curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/$TOPIC" >/dev/null 2>&1; }
+send(){ [ -z "${VLC_NTFY_URL:-}" ] || curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 while true; do
   # réplica já saiu (terminou sozinha)?

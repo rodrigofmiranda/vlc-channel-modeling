@@ -438,8 +438,7 @@ Nao ha treino rodando agora.
 
 Na ultima verificacao:
 
-- a sessao `tmux` antiga `cvae_eduardo` nao existia mais;
-- havia apenas uma sessao `tmux` chamada `eduardo`;
+- havia apenas uma sessão de terminal ativa;
 - `docker ps` nao mostrava container ativo;
 - os artefatos do ultimo run estavam completos.
 

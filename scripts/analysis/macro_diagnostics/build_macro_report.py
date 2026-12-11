@@ -33,7 +33,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-COMPARISON_V3 = Path("/home/rodrigo/comparison_v3")
+COMPARISON_V3 = Path(("__VLC_WORKSPACE_ROOT__/comparison_v3").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))))
 MODELS = ("FC", "FS")
 GATE_COLS = ("G1", "G2", "G3", "G4", "G5", "stat")
 TRAINED_DISTS = (0.75, 1.0, 1.35, 1.5)

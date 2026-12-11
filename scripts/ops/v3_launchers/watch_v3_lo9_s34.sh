@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Detached watcher: ntfy when each of the 2 hybrid follow-up legs finishes.
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 BUCKET=outputs/v3_campaign_reduced_20260611
-TOPIC=projeto_vlc_ia
 
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/$TOPIC" >/dev/null 2>&1; }
+
+send() { [ -z "${VLC_NTFY_URL:-}" ] || curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 leg_result() {
   python3 - "$1" <<'PY'

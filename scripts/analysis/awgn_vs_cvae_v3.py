@@ -8,6 +8,7 @@ nor the signal-dependent noise (rho_hetero). This quantifies where the
 generative twin beats the naive AWGN model. Trained distances only (twin valid).
 """
 from __future__ import annotations
+import os
 import csv, glob, sys, os
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 import numpy as np
@@ -45,9 +46,9 @@ def load(run_glob):
 
 
 def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else "/home/rodrigo/comparison_v3/awgn"
+    out = sys.argv[1] if len(sys.argv) > 1 else ("__VLC_WORKSPACE_ROOT__/comparison_v3/awgn").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
     os.makedirs(out, exist_ok=True)
-    base = "/home/rodrigo/cVAe_2026_full_square_v3det/outputs"
+    base = ("__VLC_WORKSPACE_ROOT__/cVAe_2026_full_square_v3det/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
     runs = {"FS": f"{base}/v3fs_crossdist_20260613/exp_*/tables/summary_by_regime.csv",
             "FC": f"{base}/v3fc_crossdist_20260613/exp_*/tables/summary_by_regime.csv"}
 

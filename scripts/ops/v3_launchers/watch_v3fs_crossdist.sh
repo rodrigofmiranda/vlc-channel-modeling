@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 OUT=outputs/v3fs_crossdist_20260613
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+send() { curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 while docker ps --format '{{.Names}}' 2>/dev/null | grep -qx cvae_v3fs_crossdist; do sleep 300; done
 # container saiu — reportar estado final
 EVAL=$(ls -d $REPO/$OUT/exp_*/  2>/dev/null | tail -1)

@@ -2,7 +2,7 @@
 # Waits for one of the 2 hot slots to free (2-slot doctrine, INFRA_GUIDE §2.1),
 # then launches the MDN audit container in the freed slot.
 set -u
-send() { curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+send() { curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 DEADLINE=$(( $(date +%s) + 6*3600 ))
 while true; do
@@ -14,5 +14,5 @@ while true; do
   fi
   sleep 120
 done
-/home/rodrigo/cVAe_2026_full_square_v3det/scripts/analysis/run_mdn_audit_eval_reuse.sh
+${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det/scripts/analysis/run_mdn_audit_eval_reuse.sh
 send "🔬 MDN audit disparado" "Slot liberou; auditoria MDN do S35C (eval-only reuse) rodando em cvae_v3_mdn_audit."

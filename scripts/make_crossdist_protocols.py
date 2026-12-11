@@ -8,10 +8,11 @@ gabarito real). Reutilizável por modulação.
 Uso: make_crossdist_protocols.py <MOD_DIR_NAME> <train_dists_csv> [out_prefix]
 ex:  make_crossdist_protocols.py FULLSQUARE_2026_V3_ORGANIZED 0.75,1.0,1.5 v3fs
 """
+import os
 import json, sys, os, glob, re
 
 ROOT_IN_CONTAINER = "/data/Dataset/V3"
-HOST_ROOT = "/home/rodrigo/1-Data/Dataset/V3"
+HOST_ROOT = ("__VLC_WORKSPACE_ROOT__/1-Data/Dataset/V3").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
 
 def rid(dist, curr):
     ds = ("%g" % dist).replace(".", "p")
@@ -52,7 +53,7 @@ def main():
                               "split_strategy": "per_experiment",
                               "regime_ids": rids}]}
 
-    outdir = "/home/rodrigo/cVAe_2026_full_square_v3det/configs"
+    outdir = ("__VLC_WORKSPACE_ROOT__/cVAe_2026_full_square_v3det/configs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
     tr = build(train_dists, "train",
                f"{mod} cross-dist TRAIN: dists {train_dists} x {len(currs)} currents (all data).")
     ev = build(dists, "eval_all",

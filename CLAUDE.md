@@ -7,12 +7,12 @@ This file stays at repo root because Claude-style tooling commonly looks for
 
 Read the common guide first:
 
-- [docs/agents/AI_AGENT_GUIDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
-- [docs/active/WORKING_STATE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
+- [docs/agents/AI_AGENT_GUIDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
+- [docs/active/WORKING_STATE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
 
 Then read:
 
-- [docs/agents/REVIEW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
+- [docs/agents/REVIEW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
 
 ## Gotchas / Invariantes (verificar no código antes de afirmar)
 
@@ -40,8 +40,7 @@ responda de memória.
   protocolo). Comparar modelos sempre pela MESMA fonte.
 - **Join de tabelas** por `(dist_m float, curr_mA int)`, NUNCA por string de regime
   (gate table escreve `dist_1m`, metrics escreve `dist_1p0m`).
-- **`cvae_eduardo`**: container de outro usuário (frequentemente shell ocioso) —
-  NÃO parar/tocar; `/home/eduardo` é permission-denied p/ rodrigo.
+- Em GPU compartilhada, confirme a carga antes de iniciar um treino.
 
 ## Claude-Specific Start
 

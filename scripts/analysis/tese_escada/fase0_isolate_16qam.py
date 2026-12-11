@@ -20,7 +20,7 @@ os.environ.setdefault("TF_CPP_MIN_LOG_LEVEL", "3")
 import numpy as np
 from scripts.analysis.compute_ber import qam_ber, equalize_axis
 
-DATA = "/home/rodrigo/1-Data/Dataset/V3"
+DATA = ("__VLC_WORKSPACE_ROOT__/1-Data/Dataset/V3").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
 RICH = f"{DATA}/FULL_CIRCLE_2026_V3_ORGANIZED/dist_1.0m/curr_400mA/full_circle_1.0m_400mA_001_20260608_155858/IQ_data"
 QAM = {
     "4QAM":  f"{DATA}/4QAM_2026_V3_ORGANIZED/dist_1.0m/curr_400mA/4QAM_1.0m_400mA_001_20260608_155634/IQ_data",

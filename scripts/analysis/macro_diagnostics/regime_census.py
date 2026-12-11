@@ -46,8 +46,8 @@ from pathlib import Path
 import numpy as np
 
 DEFAULT_MANIFESTS = {
-    "FC": "/home/rodrigo/comparison_v3/awgn/fc/manifest.json",
-    "FS": "/home/rodrigo/comparison_v3/awgn/fs/manifest.json",
+    "FC": ("__VLC_WORKSPACE_ROOT__/comparison_v3/awgn/fc/manifest.json").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
+    "FS": ("__VLC_WORKSPACE_ROOT__/comparison_v3/awgn/fs/manifest.json").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))),
 }
 
 
@@ -56,7 +56,7 @@ def _dataset_root(manifest_path: str) -> str:
     # host path may say /data/... (docker mount). Try as-is, then host fallback.
     if Path(root).exists():
         return root
-    alt = root.replace("/data/", "/home/rodrigo/1-Data/")
+    alt = root.replace("/data/", ("__VLC_WORKSPACE_ROOT__/1-Data/").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))))
     return alt if Path(alt).exists() else root
 
 

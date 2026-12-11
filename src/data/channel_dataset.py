@@ -8,6 +8,7 @@
 # Title: channel_dataset_full_square
 # GNU Radio version: 3.10.7.0
 
+import os
 from gnuradio import blocks
 import numpy
 from gnuradio import digital
@@ -29,6 +30,13 @@ import time
 class channel_dataset(gr.top_block):
 
     def __init__(self):
+        rx_address = os.environ.get("VLC_RX_USRP_ADDRESS", "").strip()
+        tx_address = os.environ.get("VLC_TX_USRP_ADDRESS", "").strip()
+        if not rx_address or not tx_address:
+            raise RuntimeError(
+                "Set VLC_RX_USRP_ADDRESS and VLC_TX_USRP_ADDRESS before running acquisition."
+            )
+
         gr.top_block.__init__(self, "channel_dataset_full_square", catch_exceptions=True)
 
         ##################################################
@@ -37,12 +45,12 @@ class channel_dataset(gr.top_block):
         self.sps = sps = 4
         self.nfilts = nfilts = 45
         self.tuning = tuning = 1000e3
-        self.sent_fname = sent_fname = "/home/rodrigo/Documents/Amplificado/FULLSQUARE/sent.bin"
+        self.sent_fname = sent_fname = ("__VLC_WORKSPACE_ROOT__/Documents/Amplificado/FULLSQUARE/sent.bin").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
         self.samples = samples = 2000e3
         self.samp_rate = samp_rate = 200e3
         self.rrc_taps = rrc_taps = firdes.root_raised_cosine(nfilts, nfilts, 1.0/float(sps), 0.35, 45*nfilts)
         self.rf_gain = rf_gain = 1
-        self.recv_fname = recv_fname = "/home/rodrigo/Documents/Amplificado/FULLSQUARE/received.bin"
+        self.recv_fname = recv_fname = ("__VLC_WORKSPACE_ROOT__/Documents/Amplificado/FULLSQUARE/received.bin").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
         self.phase_bw = phase_bw = 0.00628
         self.excess_bw = excess_bw = 0.35
         self.arity = arity = 4
@@ -52,7 +60,7 @@ class channel_dataset(gr.top_block):
         ##################################################
 
         self.uhd_usrp_source_0 = uhd.usrp_source(
-            ",".join(("addr0=192.168.10.3", "")),
+            ",".join((f"addr0={rx_address}", "")),
             uhd.stream_args(
                 cpu_format="fc32",
                 args='',
@@ -68,7 +76,7 @@ class channel_dataset(gr.top_block):
         self.uhd_usrp_source_0.set_bandwidth((samp_rate/2), 0)
         self.uhd_usrp_source_0.set_normalized_gain(rf_gain, 0)
         self.uhd_usrp_sink_0 = uhd.usrp_sink(
-            ",".join(("addr0=192.168.10.2", '')),
+            ",".join((f"addr0={tx_address}", '')),
             uhd.stream_args(
                 cpu_format="fc32",
                 args='',

@@ -3,7 +3,7 @@
 Este diretório contém os resultados da validação do gêmeo digital do canal VLC através do método de **cross-correlation entrada-saída**, correspondendo ao terceiro eixo de validação da tese (ortogonal aos *gates* distribucionais e à calibração e2e).
 
 Para os fundamentos científicos detalhados, consulte a documentação em:
-[cross_correlation_fundamento_2026-06-13.md](file:///home/rodrigo/TESE/06_validacao_do_gemeo/cross_correlation_fundamento_2026-06-13.md).
+[cross_correlation_fundamento_2026-06-13.md](file://~/TESE/06_validacao_do_gemeo/cross_correlation_fundamento_2026-06-13.md).
 
 ---
 

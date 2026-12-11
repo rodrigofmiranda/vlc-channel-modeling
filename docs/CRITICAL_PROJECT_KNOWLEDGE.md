@@ -33,26 +33,25 @@
   -e NVIDIA_VISIBLE_DEVICES=all -e CVAE_DETERMINISTIC=1 -e CVAE_DET_OPDET=0
   -e CVAE_DET_SETSEED=0 -e CVAE_DECODER_LOGVAR_CLAMP_LO=-6.61 -e ..._HI=-0.54
   -u $(id -u):$(id -g) -e HOME=$WORKDIR -v $REPO:$WORKDIR
-  -v /home/rodrigo/cVAe_2026_full_square/.pydeps:$WORKDIR/.pydeps
-  -v /home/rodrigo/1-Data:/data:ro -w $WORKDIR vlc/tf25-gpu-ready:1`. WORKDIR =
-  `/workspace/2026/feat_seq_bigru_residual_cvae`.
+  -v ${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/.pydeps:$WORKDIR/.pydeps
+  -v ${VLC_WORKSPACE_ROOT}/1-Data:/data:ro -w $WORKDIR vlc/tf25-gpu-ready:1`. WORKDIR =
+  `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`.
 - Detached que sobrevive a cortes do harness: `setsid nohup bash script.sh ... & disown`.
 - **GRU**: o kernel cuDNN fundido falha → fallback automático
   `seq_gru_backend='compat'` (funciona, mais lento). Esperado, não é erro.
-- **`cvae_eduardo`**: container de OUTRO usuário (frequentemente shell ocioso) —
-  NÃO parar/tocar; `/home/eduardo` é permission-denied p/ rodrigo.
-- Exemplos prontos: `/home/rodrigo/launch_v3fc_e1gauss_now.sh` (modelo).
+- Em GPU compartilhada, confirme a carga antes de iniciar um treino.
+- Exemplos prontos: `${VLC_WORKSPACE_ROOT}/launch_v3fc_e1gauss_now.sh` (modelo).
 
 ## 3. Dataset / paths
 - **V3 = 5 LEDs saudáveis** (chegou 06-08, em uso). V2 = 3 LEDs + 1 meio-queimado.
-- Dados: `/home/rodrigo/1-Data/Dataset/V3/{FULLSQUARE,FULL_CIRCLE,4QAM,16QAM,64QAM}_2026_V3_ORGANIZED`,
+- Dados: `${VLC_WORKSPACE_ROOT}/1-Data/Dataset/V3/{FULLSQUARE,FULL_CIRCLE,4QAM,16QAM,64QAM}_2026_V3_ORGANIZED`,
   **7 dist × 9 curr = 63 regimes** cada.
-- Treino lê via `--dataset_root`; em docker: `-v /home/rodrigo/1-Data:/data:ro` +
+- Treino lê via `--dataset_root`; em docker: `-v ${VLC_WORKSPACE_ROOT}/1-Data:/data:ro` +
   `--dataset_root /data/Dataset/V3/FULL_CIRCLE_2026_V3_ORGANIZED`.
 - **Split cross-distance** (definido pelo Rodrigo): TREINO = `{0.75, 1.0, 1.35, 1.5}` m
   (4 dist × 9 curr = 36); UNSEEN = `{0.9, 1.16, 1.25}` m (interpolação).
-- `/home/rodrigo/knowledge` (papers/notes), `/home/rodrigo/TESE` (tese, git próprio),
-  `/home/rodrigo/comparison_v3` (comparações V3), `/home/rodrigo/ai_workflow`
+- `${VLC_WORKSPACE_ROOT}/knowledge` (papers/notes), `${VLC_WORKSPACE_ROOT}/TESE` (tese, git próprio),
+  `${VLC_WORKSPACE_ROOT}/comparison_v3` (comparações V3), `${VLC_WORKSPACE_ROOT}/ai_workflow`
   (hub: `EXPERIMENT_HISTORY.md`). Fonte: [[reference-data-layout-1data]].
 
 ## 4. Decisões de projeto
@@ -192,9 +191,9 @@
 - Fontes: REDESIGN_PLAN.md, [[project-macro-diagnostics-pipeline]].
 
 ## 7. Infra / hábitos
-- **ntfy**: todo run longo avisa em `https://ntfy.sh/projeto_vlc_ia` (Rodrigo larga
+- **ntfy**: todo run longo avisa em `the configured notification endpoint` (Rodrigo larga
   o terminal). Sempre deixar watcher/notificação.
-- **Comparações**: SEMPRE consultar `/home/rodrigo/comparison` (V2 congelada) p/
+- **Comparações**: SEMPRE consultar `${VLC_WORKSPACE_ROOT}/comparison` (V2 congelada) p/
   estilo antes de desenhar comparação nova ([[feedback-comparison-folder]]).
 - **Memória de projeto**: `~/.claude/projects/-home-rodrigo/memory/` (índice
   `MEMORY.md`). Atualizar ao tomar decisões/achados duráveis.

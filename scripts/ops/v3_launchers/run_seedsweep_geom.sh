@@ -2,10 +2,10 @@
 # Seed-sweep por geometria (C4): hibrido S35CG6A em FS e FC, seeds 34/35/36,
 # budget reduzido (cap 100k), UM POR VEZ, container --memory limitado, ntfy/run.
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 WORKDIR=/workspace/2026/feat_seq_bigru_residual_cvae
-TOPIC=projeto_vlc_ia
-send(){ curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/$TOPIC" >/dev/null 2>&1; }
+
+send(){ [ -z "${VLC_NTFY_URL:-}" ] || curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 declare -A DSROOT=( [fs]=/data/Dataset/V3/FULLSQUARE_2026_V3_ORGANIZED [fc]=/data/Dataset/V3/FULL_CIRCLE_2026_V3_ORGANIZED )
 declare -A PROT=( [fs]=configs/protocol_v3fs_cross_train.json [fc]=configs/protocol_v3fc_cross_train.json )
@@ -26,9 +26,9 @@ for SEED in 34 35 36; do
       --memory=24g --memory-swap=24g \
       -v /etc/passwd:/etc/passwd:ro -v /etc/group:/etc/group:ro \
       -v "$REPO":"$WORKDIR" \
-      -v /home/rodrigo/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
-      -v /home/rodrigo/cVAe_2026_full_square/.git:/home/rodrigo/cVAe_2026_full_square/.git:ro \
-      -v /home/rodrigo/1-Data:/data:ro \
+      -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
+      -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.git:${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.git:ro \
+      -v ${VLC_WORKSPACE_ROOT:-$HOME}/1-Data:/data:ro \
       -w "$WORKDIR" \
       --entrypoint bash vlc/tf25-gpu-ready:1 -lc "
         source scripts/ops/container_bootstrap_python.sh 2>/dev/null || true

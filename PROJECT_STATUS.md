@@ -7,7 +7,7 @@
 
 Worktrees git registradas neste repositorio:
 
-1. `/workspace/2026/feat_seq_bigru_residual_cvae`
+1. `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae`
    - branch: `feat/mdn-g5-recovery`
    - status: worktree ativa atual
    - foco: recuperar as falhas residuais de `G5` perto de `0.8 m` partindo da
@@ -209,29 +209,29 @@ Artefatos operacionais principais:
 
 Raiz:
 
-- [README.md](/workspace/2026/feat_seq_bigru_residual_cvae/README.md)
+- [README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/README.md)
   - guia principal do repositorio para leitura no GitHub
-- [PROJECT_STATUS.md](/workspace/2026/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
+- [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
   - inventario oficial das worktrees e estado ativo
-- [CODEX.md](/workspace/2026/feat_seq_bigru_residual_cvae/CODEX.md)
+- [CODEX.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CODEX.md)
   - stub de auto-discovery para Codex
-- [CLAUDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/CLAUDE.md)
+- [CLAUDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/CLAUDE.md)
   - stub de auto-discovery para Claude
 
 Docs ativos:
 
-- [docs/README.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/README.md)
-- [docs/active/WORKING_STATE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
-- [docs/reference/PROTOCOL.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
-- [docs/reference/EXPERIMENT_WORKFLOW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
-- [docs/reference/MODELING_ASSUMPTIONS.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/MODELING_ASSUMPTIONS.md)
-- [docs/agents/AI_AGENT_GUIDE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
-- [docs/agents/REVIEW.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
+- [docs/README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/README.md)
+- [docs/active/WORKING_STATE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
+- [docs/reference/PROTOCOL.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
+- [docs/reference/EXPERIMENT_WORKFLOW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/EXPERIMENT_WORKFLOW.md)
+- [docs/reference/MODELING_ASSUMPTIONS.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/MODELING_ASSUMPTIONS.md)
+- [docs/agents/AI_AGENT_GUIDE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/AI_AGENT_GUIDE.md)
+- [docs/agents/REVIEW.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/agents/REVIEW.md)
 
 ## Como Retomar Rapidamente
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 git status -sb
 git worktree list
 python scripts/analysis/summarize_experiment.py "$(ls -td outputs/exp_* | head -1)"
@@ -239,13 +239,13 @@ python scripts/analysis/summarize_experiment.py "$(ls -td outputs/exp_* | head -
 
 Depois disso, leia:
 
-1. [README.md](/workspace/2026/feat_seq_bigru_residual_cvae/README.md)
-2. [PROJECT_STATUS.md](/workspace/2026/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
-3. [docs/active/WORKING_STATE.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
-4. [docs/reference/PROTOCOL.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
+1. [README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/README.md)
+2. [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/PROJECT_STATUS.md)
+3. [docs/active/WORKING_STATE.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/active/WORKING_STATE.md)
+4. [docs/reference/PROTOCOL.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/reference/PROTOCOL.md)
 
 ## Arquivo Historico
 
 Tudo que deixou de ser documento vivo foi movido para:
 
-- [docs/archive/README.md](/workspace/2026/feat_seq_bigru_residual_cvae/docs/archive/README.md)
+- [docs/archive/README.md](${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/docs/archive/README.md)

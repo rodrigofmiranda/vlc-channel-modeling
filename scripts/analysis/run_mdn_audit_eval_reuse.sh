@@ -6,7 +6,7 @@
 # (reuse path skips pipeline set_seed; "Random ops require a seed").
 # No --stat_tests: G6 not needed for the audit, saves the permutation cost.
 set -u
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 WORKDIR=/workspace/2026/feat_seq_bigru_residual_cvae
 OUT=outputs/mdn_audit_s35c_20260611
 MODEL_DIR=outputs/v3_campaign_reduced_20260611/s35c/exp_20260611_181112/train
@@ -24,11 +24,11 @@ docker run -d --rm --name "$CNAME" \
   -e CVAE_DECODER_LOGVAR_CLAMP_LO=-6.61 -e CVAE_DECODER_LOGVAR_CLAMP_HI=-0.54 \
   -v /etc/passwd:/etc/passwd:ro -v /etc/group:/etc/group:ro \
   -v "$REPO":"$WORKDIR" \
-  -v /home/rodrigo/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
-  -v /home/rodrigo/cVAe_2026_full_square/.git:/home/rodrigo/cVAe_2026_full_square/.git:ro \
-  -v /home/rodrigo/1-Data:/data:ro \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.git:${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.git:ro \
+  -v ${VLC_WORKSPACE_ROOT:-$HOME}/1-Data:/data:ro \
   -w "$WORKDIR" \
-  --entrypoint bash vlc/tf25-gpu-ready:1 -lc "
+  -e VLC_NTFY_URL --entrypoint bash vlc/tf25-gpu-ready:1 -lc "
     source scripts/ops/container_bootstrap_python.sh 2>/dev/null || true
     export PYTHONPATH=\$PWD
     python -u -m src.protocol.run \
@@ -43,5 +43,5 @@ docker run -d --rm --name "$CNAME" \
       > $OUT/run.log 2>&1
     curl -fsS -H 'Title: 🔬 MDN audit S35C concluído' \
       -d 'eval-only reuse 12 regimes; mdn_audit.json por regime em $OUT' \
-      https://ntfy.sh/projeto_vlc_ia >/dev/null 2>&1 || true
+      -- \"\${VLC_NTFY_URL:-}\" >/dev/null 2>&1 || true
   "

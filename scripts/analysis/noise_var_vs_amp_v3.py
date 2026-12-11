@@ -31,9 +31,9 @@ sys.path.insert(0, REPO)
 
 FS_MODEL = os.path.join(REPO, "outputs/v3fs_crossdist_20260613/exp_20260613_205805/train/models/best_model_full.keras")
 FC_MODEL = os.path.join(REPO, "outputs/v3fc_crossdist_20260613/exp_20260613_211826/train/models/best_model_full.keras")
-FS_DATA  = "/home/rodrigo/1-Data/Dataset/V3/FULLSQUARE_2026_V3_ORGANIZED"
-FC_DATA  = "/home/rodrigo/1-Data/Dataset/V3/FULL_CIRCLE_2026_V3_ORGANIZED"
-OUT_DIR  = "/home/rodrigo/comparison_v3/awgn"
+FS_DATA  = ("__VLC_WORKSPACE_ROOT__/1-Data/Dataset/V3/FULLSQUARE_2026_V3_ORGANIZED").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
+FC_DATA  = ("__VLC_WORKSPACE_ROOT__/1-Data/Dataset/V3/FULL_CIRCLE_2026_V3_ORGANIZED").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
+OUT_DIR  = ("__VLC_WORKSPACE_ROOT__/comparison_v3/awgn").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~")))
 
 TRAINED_DISTS  = [0.75, 1.0, 1.35, 1.5]
 ARTICLE_DISTS  = [1.0, 1.35, 1.5]   # exclude near-field from article figs

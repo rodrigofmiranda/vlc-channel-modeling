@@ -13,15 +13,15 @@
 #   --label <nome>    Rótulo do run (default: fc_fs_base).
 set -u
 
-HERE=/home/rodrigo/comparison_v3/macro_diagnostics
-ROOT=/home/rodrigo/comparison_v3
-REPO=/home/rodrigo/cVAe_2026_full_square_v3det
+HERE=${VLC_WORKSPACE_ROOT:-$HOME}/comparison_v3/macro_diagnostics
+ROOT=${VLC_WORKSPACE_ROOT:-$HOME}/comparison_v3
+REPO=${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square_v3det
 WORKDIR=/workspace/2026/feat_seq_bigru_residual_cvae
 STAMP=$(date -u +%Y%m%d_%H%M%S)
 MODE=fast
 REGEN_UPSTREAM=0
 LABEL=fc_fs_base
-send(){ curl -fsS -H "Title: $1" -d "$2" "https://ntfy.sh/projeto_vlc_ia" >/dev/null 2>&1; }
+send(){ curl -fsS -H "Title: $1" -d "$2" -- "${VLC_NTFY_URL:-}" >/dev/null 2>&1 || true; }
 
 args=("$@")
 i=0
@@ -58,10 +58,10 @@ if [ "$MODE" = "full" ]; then
     -u "$(id -u):$(id -g)" -e HOME="$WORKDIR" -e CVAE_REPO="$WORKDIR" \
     --memory=16g --memory-swap=16g \
     -v /etc/passwd:/etc/passwd:ro -v /etc/group:/etc/group:ro \
-    -v /home/rodrigo:/home/rodrigo \
+    -v ${VLC_WORKSPACE_ROOT:-$HOME}:${VLC_WORKSPACE_ROOT:-$HOME} \
     -v "$REPO":"$WORKDIR" \
-    -v /home/rodrigo/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
-    -v /home/rodrigo/1-Data:/data:ro \
+    -v ${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_full_square/.pydeps:"$WORKDIR"/.pydeps \
+    -v ${VLC_WORKSPACE_ROOT:-$HOME}/1-Data:/data:ro \
     -w "$WORKDIR" \
     --entrypoint bash vlc/tf25-gpu-ready:1 -lc '
       source scripts/ops/container_bootstrap_python.sh 2>/dev/null || true

@@ -13,11 +13,12 @@ regime_id, validation_status=pass/fail, gate_g1..g6, stat_screen_pass) and build
 Pure stdlib, CPU, reuses existing eval artifacts (no GPU/training).
 """
 from __future__ import annotations
+import os
 import argparse, csv, os, re, statistics
 from datetime import datetime, UTC
 from pathlib import Path
 
-OUTPUTS = Path("/home/rodrigo/cVAe_2026_full_square_v3det/outputs")
+OUTPUTS = Path(("__VLC_WORKSPACE_ROOT__/cVAe_2026_full_square_v3det/outputs").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))))
 
 # All available near-champions w/ eval63 + per-regime gates. name -> summary_by_regime.csv
 _PATHS = {
@@ -72,7 +73,7 @@ def main():
     args = ap.parse_args()
     CHAMPIONS = {n: _PATHS[n] for n in CHAMPION_SETS[args.set]}
     stamp = datetime.now(UTC).strftime("%Y%m%d_%H%M%S")
-    out_dir = Path(args.out_dir or f"/home/rodrigo/comparison_v3/macro_diagnostics/champion_comparisons/{stamp}_champion_set_{args.set}")
+    out_dir = Path(args.out_dir or (f"__VLC_WORKSPACE_ROOT__/comparison_v3/macro_diagnostics/champion_comparisons/{stamp}_champion_set_{args.set}").replace("__VLC_WORKSPACE_ROOT__", os.environ.get("VLC_WORKSPACE_ROOT", os.path.expanduser("~"))))
     out_dir.mkdir(parents=True, exist_ok=True)
 
     data = {name: _load(p) for name, p in CHAMPIONS.items()}
