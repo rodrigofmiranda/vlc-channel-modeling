@@ -84,20 +84,20 @@ regime físico.
 
 ## 3. Documentos ativos
 
-- [README.md](/workspace/2026/README.md): visão geral e uso
-- [PROJECT_STATUS.md](/workspace/2026/PROJECT_STATUS.md): estado atual do código
-- [TRAINING_PLAN.md](/workspace/2026/TRAINING_PLAN.md): plano científico e gates
-- [docs/PROTOCOL.md](/workspace/2026/docs/PROTOCOL.md): protocolo, artefatos e CLI
-- [docs/MODELING_ASSUMPTIONS.md](/workspace/2026/docs/MODELING_ASSUMPTIONS.md): premissas do modelo
+- [README.md](${VLC_PROJECT_ROOT}/README.md): visão geral e uso
+- [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/PROJECT_STATUS.md): estado atual do código
+- [TRAINING_PLAN.md](${VLC_PROJECT_ROOT}/TRAINING_PLAN.md): plano científico e gates
+- [docs/PROTOCOL.md](${VLC_PROJECT_ROOT}/docs/PROTOCOL.md): protocolo, artefatos e CLI
+- [docs/MODELING_ASSUMPTIONS.md](${VLC_PROJECT_ROOT}/docs/MODELING_ASSUMPTIONS.md): premissas do modelo
 
 ## 4. Documentos arquivados
 
-- [docs/archive/REFACTOR_PLAN_legacy.md](/workspace/2026/docs/archive/REFACTOR_PLAN_legacy.md)
+- [docs/archive/REFACTOR_PLAN_legacy.md](${VLC_PROJECT_ROOT}/docs/archive/REFACTOR_PLAN_legacy.md)
 
 ## 5. Como retomar rapidamente
 
 ```bash
-cd /workspace/2026
+cd ${VLC_PROJECT_ROOT}
 git status -sb
 git log --oneline -5
 python -m pytest tests -q
@@ -105,6 +105,6 @@ python -m pytest tests -q
 
 Depois disso:
 
-- leia [PROJECT_STATUS.md](/workspace/2026/PROJECT_STATUS.md)
-- leia [TRAINING_PLAN.md](/workspace/2026/TRAINING_PLAN.md)
+- leia [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/PROJECT_STATUS.md)
+- leia [TRAINING_PLAN.md](${VLC_PROJECT_ROOT}/TRAINING_PLAN.md)
 - rode o smoke ou o protocolo desejado

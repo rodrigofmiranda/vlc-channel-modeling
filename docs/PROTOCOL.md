@@ -10,7 +10,7 @@ The runner supports two distinct execution modes:
 ## Quick start
 
 ```bash
-cd /workspace/2026
+cd ${VLC_PROJECT_ROOT}
 export PYTHONPATH="$PWD"
 
 # Auto-discover all regimes from dataset (default — no config needed)

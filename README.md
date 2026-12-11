@@ -8,15 +8,15 @@ Autoencoder (cVAE) with heteroscedastic decoding and conditional prior.
 
 Use these documents in this order:
 
-- [PROJECT_STATUS.md](/workspace/2026/PROJECT_STATUS.md) — current architecture and repo state
-- [TRAINING_PLAN.md](/workspace/2026/TRAINING_PLAN.md) — active scientific plan and gates
-- [docs/DIAGNOSTIC_CHECKLIST.md](/workspace/2026/docs/DIAGNOSTIC_CHECKLIST.md) — executable diagnostic workflow
-- [docs/PROTOCOL.md](/workspace/2026/docs/PROTOCOL.md) — protocol runner, artifacts, CLI
-- [docs/MODELING_ASSUMPTIONS.md](/workspace/2026/docs/MODELING_ASSUMPTIONS.md) — modeling rationale
+- [PROJECT_STATUS.md](${VLC_PROJECT_ROOT}/PROJECT_STATUS.md) — current architecture and repo state
+- [TRAINING_PLAN.md](${VLC_PROJECT_ROOT}/TRAINING_PLAN.md) — active scientific plan and gates
+- [docs/DIAGNOSTIC_CHECKLIST.md](${VLC_PROJECT_ROOT}/docs/DIAGNOSTIC_CHECKLIST.md) — executable diagnostic workflow
+- [docs/PROTOCOL.md](${VLC_PROJECT_ROOT}/docs/PROTOCOL.md) — protocol runner, artifacts, CLI
+- [docs/MODELING_ASSUMPTIONS.md](${VLC_PROJECT_ROOT}/docs/MODELING_ASSUMPTIONS.md) — modeling rationale
 
 Historical refactor planning has been archived under:
 
-- [docs/archive/REFACTOR_PLAN_legacy.md](/workspace/2026/docs/archive/REFACTOR_PLAN_legacy.md)
+- [docs/archive/REFACTOR_PLAN_legacy.md](${VLC_PROJECT_ROOT}/docs/archive/REFACTOR_PLAN_legacy.md)
 
 ## Objective
 
@@ -445,8 +445,8 @@ git lfs install
 
 ```bash
 # Full clone (downloads all LFS objects — ~1.1 GB)
-git clone https://github.com/rodrigofmiranda/cVAe_2026.git
-cd cVAe_2026
+git clone https://github.com/rodrigofmiranda/vlc-channel-modeling.git
+cd vlc-channel-modeling
 
 # If you already cloned without LFS, pull the data:
 git lfs pull
@@ -549,3 +549,7 @@ print(f"EVM: {report['evm_pct']:.2f}%  SNR: {report['snr_dB']:.2f} dB")
 - Székely & Rizzo, "Testing for Equal Distributions in High Dimension", 2004 (Energy distance).
 - Benjamini & Hochberg, "Controlling the False Discovery Rate", 1995 (FDR).
 - Surveys on data-driven VLC channel modeling (2020–2025).
+
+## Optional hardware configuration
+
+Set `VLC_RX_USRP_ADDRESS` and `VLC_TX_USRP_ADDRESS` in your local environment before running the GNU Radio acquisition flowgraph.
