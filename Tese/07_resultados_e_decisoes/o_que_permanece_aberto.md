@@ -11,9 +11,9 @@ meramente operacionais.
 
 ## Fontes canônicas usadas
 
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
 
 ## Status do texto
 

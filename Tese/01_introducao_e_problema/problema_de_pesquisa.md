@@ -12,10 +12,10 @@ de família de modelo ou de cronologia experimental.
 
 ## Fontes canônicas usadas
 
-- [README do projeto](/home/rodrigo/cVAe_2026_mdn_return/README.md)
-- [PROJECT_STATUS](/home/rodrigo/cVAe_2026_mdn_return/PROJECT_STATUS.md)
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
+- [README do projeto](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/README.md)
+- [PROJECT_STATUS](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/PROJECT_STATUS.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
 
 ## Status do texto
 
@@ -52,10 +52,10 @@ Ao longo do projeto, três dificuldades se tornaram centrais:
 
 - A linha `full_square` foi progressivamente refinada até localizar o gargalo
   em regimes `0.8 m` de baixa corrente, conforme
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
 - A auditoria metodológica mostrou que o twin deve ser lido sobretudo por
   `G1..G5`, com `G6` separado como tela estatística, conforme
-  [gate_validation_audit](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md).
+  [gate_validation_audit](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md).
 
 ## Implicações
 

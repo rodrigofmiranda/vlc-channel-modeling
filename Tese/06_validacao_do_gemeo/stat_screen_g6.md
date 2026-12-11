@@ -11,10 +11,10 @@ ele significa e o que ele não significa.
 
 ## Fontes canônicas usadas
 
-- [gate_validation_audit](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
-- [gate_threshold_calibration](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md)
-- [PROTOCOL](/home/rodrigo/cVAe_2026_shape/docs/reference/PROTOCOL.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [gate_validation_audit](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
+- [gate_threshold_calibration](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md)
+- [PROTOCOL](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/docs/reference/PROTOCOL.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
 
 ## Status do texto
 
@@ -51,12 +51,12 @@ threshold de engenharia calibrado.
 ## Evidências
 
 - A auditoria de significado de `G6` está em
-  [gate_validation_audit](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md).
+  [gate_validation_audit](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md).
 - A separação explícita entre `validation_status_twin` e `stat_screen_pass`
   aparece no
-  [PROTOCOL](/home/rodrigo/cVAe_2026_shape/docs/reference/PROTOCOL.md)
+  [PROTOCOL](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/docs/reference/PROTOCOL.md)
   e na
-  [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
+  [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
 
 ## Implicações
 

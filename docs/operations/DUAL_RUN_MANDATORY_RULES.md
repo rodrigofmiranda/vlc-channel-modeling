@@ -60,7 +60,7 @@ O ponto que este memo torna explicito e a consequencia operacional disso:
 Comando minimo de verificacao:
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
 ```
 
 ### 4. Separacao obrigatoria de artefatos
@@ -148,7 +148,7 @@ Cada run serio deve deixar registrado:
 Quando o run for lancado corretamente, acompanhe por:
 
 ```bash
-tail -f /home/rodrigo/cVAe_2026_shape_fullcircle/outputs/_launch_logs/<RUN_STAMP>_<slot>_<run_tag>.log
+tail -f ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/_launch_logs/<RUN_STAMP>_<slot>_<run_tag>.log
 ```
 
 ## Regra De Ouro

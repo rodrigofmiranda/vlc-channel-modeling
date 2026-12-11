@@ -12,10 +12,10 @@ aparecem depois em `full_square`, `full_circle` e validação.
 
 ## Fontes canônicas usadas
 
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [vlc_probabilistic_shaping_strategy](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
-- [support_hyperparameter_scientific_screening](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/support_hyperparameter_scientific_screening_2026-04-08.md)
-- [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [vlc_probabilistic_shaping_strategy](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
+- [support_hyperparameter_scientific_screening](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/support_hyperparameter_scientific_screening_2026-04-08.md)
+- [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
 
 ## Status do texto
 
@@ -49,14 +49,14 @@ aparecem depois em `full_square`, `full_circle` e validação.
 
 - `H1`, `H2` e `H3` aparecem de forma convergente na reconstrução de linhagem
   em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
 - `H4` e `H5` sustentam a linha `shape` e o posterior restart limpo em
   `full_circle`, como discutido em
-  [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+  [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
   e
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
 - `H6` e `H7` aparecem explicitamente na auditoria de validação em
-  [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md).
+  [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md).
 
 ## Implicações
 

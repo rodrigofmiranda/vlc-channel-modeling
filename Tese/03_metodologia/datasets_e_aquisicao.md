@@ -15,11 +15,11 @@ Este documento cobre:
 
 ## Fontes canônicas usadas
 
-- [VLC_DATA_FLOW_FROM_ACQUISITION_TO_TRAINING](/home/rodrigo/cVAe_2026_mdn_return/docs/reference/VLC_DATA_FLOW_FROM_ACQUISITION_TO_TRAINING.txt)
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
-- [DATASET_LFS_UPLOAD](/home/rodrigo/cVAe_2026_mdn_return/docs/operations/DATASET_LFS_UPLOAD.md)
+- [VLC_DATA_FLOW_FROM_ACQUISITION_TO_TRAINING](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/reference/VLC_DATA_FLOW_FROM_ACQUISITION_TO_TRAINING.txt)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [DATASET_LFS_UPLOAD](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/operations/DATASET_LFS_UPLOAD.md)
 
 ## Status do texto
 
@@ -48,13 +48,13 @@ um deve entrar na argumentação da tese?
 ## Evidências
 
 - A distinção entre `full_square` e `full_circle` está consolidada em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
   e
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
 - O papel de `16QAM` como checagem externa aparece em
-  [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
+  [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
   e em
-  [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
+  [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
 
 ## Implicações
 

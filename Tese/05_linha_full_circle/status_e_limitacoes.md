@@ -15,9 +15,9 @@ Este texto resume:
 
 ## Fontes canônicas usadas
 
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
 
 ## Status do texto
 
@@ -62,10 +62,10 @@ Este texto resume:
 
 - A própria checklist ativa recomenda separar `G1..G5` de `G6` e não
   superinterpretar o screen estatístico, em
-  [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
+  [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
 - A execução recente do follow-up soft-radial e dos reruns diretos de
   confirmação está registrada em
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
 
 ## Implicações
 

@@ -6,7 +6,7 @@ Bootstrap curto para entregar contexto a outra IA sem despejar todo o historico.
 
 Atualize estes campos antes de reutilizar o arquivo:
 
-- repo: `/home/rodrigo/cVAe_2026_mdn_return`
+- repo: `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
 - branch: `feat/channel-residual-architecture`
 - commit: `eaef7f0`
 - worktree: limpa

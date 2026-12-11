@@ -20,13 +20,13 @@ entrada para reunião, acompanhamento e prestação de contas da evolução rece
 
 ## Fontes canônicas usadas
 
-- [full_square branch head synthesis](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
-- [full_square last commit reference](/home/rodrigo/cVAe_2026_full_square/src/models/cvae_sequence.py#L729)
-- [full_circle project status](/home/rodrigo/cVAe_2026_shape_fullcircle/PROJECT_STATUS.md)
-- [full_circle 16QAM crossline summary](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
-- [thesis crossline note](/home/rodrigo/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md)
-- [thesis 16QAM note](/home/rodrigo/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/validacao_externa_16qam.md)
-- [thesis results by line](/home/rodrigo/cVAe_2026_mdn_return/Tese/07_resultados_e_decisoes/resultados_por_linha.md)
+- [full_square branch head synthesis](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
+- [full_square last commit reference](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/src/models/cvae_sequence.py#L729)
+- [full_circle project status](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/PROJECT_STATUS.md)
+- [full_circle 16QAM crossline summary](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
+- [thesis crossline note](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md)
+- [thesis 16QAM note](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/validacao_externa_16qam.md)
+- [thesis results by line](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/07_resultados_e_decisoes/resultados_por_linha.md)
 
 ## Status do texto
 
@@ -36,9 +36,9 @@ entrada para reunião, acompanhamento e prestação de contas da evolução rece
 
 | Frente | Worktree | Branch | Commit mais recente | Objetivo do último ciclo | Leitura estabilizada | Artefato principal |
 | --- | --- | --- | --- | --- | --- | --- |
-| `full_square` | `/home/rodrigo/cVAe_2026_full_square` | `research/full-square` | `f6623b6` | corrigir o loader do `legacy2025`, fechar o rerun limpo e consolidar a leitura crossline `full_square` versus `full_circle` | `best_compare_large` segue como melhor balizador externo do lado `full_square`; `legacy2025` voltou a ser comparável, mas ficou fraco | [full_square_vs_full_circle_master_table_2026-04-23.md](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md) |
-| `full_circle` | `/home/rodrigo/cVAe_2026_shape_fullcircle` | `research/full-circle` | `40a12c8` | endurecer a infraestrutura de avaliação, tornar paths portáveis, separar testes estatísticos auxiliares da GPU principal e consolidar a comparação externa `16QAM` com o braço `soft-radial` | `soft_rinf_local` é hoje o melhor compromisso metodológico dentro de `full_circle`; `disk_geom3` continua como teto operacional; `full_square` ainda vence na leitura externa global | [README.md](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md) |
-| `Tese / mdn_return` | `/home/rodrigo/cVAe_2026_mdn_return` | `research/mdn-return-20260416` | `081c1a7` | transformar o estado recente em material apresentável e rastreável para a tese, incluindo validação externa `16QAM`, leitura crossline e regras operacionais de dual-run | a tese já separa com clareza: validação principal do twin, validação externa e linha histórica descartada por desempenho real | [comparacao_crossline_full_square_vs_full_circle_2026-04-23.md](/home/rodrigo/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md) |
+| `full_square` | `${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square` | `research/full-square` | `f6623b6` | corrigir o loader do `legacy2025`, fechar o rerun limpo e consolidar a leitura crossline `full_square` versus `full_circle` | `best_compare_large` segue como melhor balizador externo do lado `full_square`; `legacy2025` voltou a ser comparável, mas ficou fraco | [full_square_vs_full_circle_master_table_2026-04-23.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md) |
+| `full_circle` | `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle` | `research/full-circle` | `40a12c8` | endurecer a infraestrutura de avaliação, tornar paths portáveis, separar testes estatísticos auxiliares da GPU principal e consolidar a comparação externa `16QAM` com o braço `soft-radial` | `soft_rinf_local` é hoje o melhor compromisso metodológico dentro de `full_circle`; `disk_geom3` continua como teto operacional; `full_square` ainda vence na leitura externa global | [README.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md) |
+| `Tese / mdn_return` | `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return` | `research/mdn-return-20260416` | `081c1a7` | transformar o estado recente em material apresentável e rastreável para a tese, incluindo validação externa `16QAM`, leitura crossline e regras operacionais de dual-run | a tese já separa com clareza: validação principal do twin, validação externa e linha histórica descartada por desempenho real | [comparacao_crossline_full_square_vs_full_circle_2026-04-23.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md) |
 
 ## Cinco Pontos Para Apresentação Oral
 
@@ -73,10 +73,10 @@ A leitura mais madura que pode ser apresentada hoje é:
 
 Se houver pouco tempo, a ordem mais eficiente é:
 
-1. [comparacao_crossline_full_square_vs_full_circle_2026-04-23.md](/home/rodrigo/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md)
-2. [full_square_vs_full_circle_master_table_2026-04-23.md](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
-3. [README.md](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
-4. [resultados_por_linha.md](/home/rodrigo/cVAe_2026_mdn_return/Tese/07_resultados_e_decisoes/resultados_por_linha.md)
+1. [comparacao_crossline_full_square_vs_full_circle_2026-04-23.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/06_validacao_do_gemeo/comparacao_crossline_full_square_vs_full_circle_2026-04-23.md)
+2. [full_square_vs_full_circle_master_table_2026-04-23.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
+3. [README.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
+4. [resultados_por_linha.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/Tese/07_resultados_e_decisoes/resultados_por_linha.md)
 
 ## Implicações
 

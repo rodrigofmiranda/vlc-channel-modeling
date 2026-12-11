@@ -1,5 +1,5 @@
 {
-  "exp_dir": "C:\\Users\\rodrigo.miranda\\UFSM (rodrigo.miranda@acad.ufsm.br)\\Doutorado\\IA\\1-Data\\Dataraw\\FULLSQUARE_ORGANIZED_2026\\dist_1.0m\\curr_300mA\\full_square_1m_300mA_001_20260210_154725",
+  "exp_dir": "data/dataset_fullsquare_organized/dist_1.0m/curr_300mA/full_square_1m_300mA_001_20260210_154725",
   "dist_m": 1.0,
   "curr_mA": 300.0,
   "regime_id": "dist_1p0m__curr_300mA",

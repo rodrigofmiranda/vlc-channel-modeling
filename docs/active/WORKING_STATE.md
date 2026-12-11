@@ -8,7 +8,7 @@ start here.
 ## Current Worktree
 
 - active worktree:
-  - `/home/rodrigo/cVAe_2026_mdn_return`
+  - `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
 - active branch:
   - `research/mdn-return-20260416`
 - git worktree count:

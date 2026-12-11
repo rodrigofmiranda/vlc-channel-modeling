@@ -12,9 +12,9 @@ linha: melhores números operacionais não substituem baseline limpa.
 
 ## Fontes canônicas usadas
 
-- [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
 
 ## Status do texto
 
@@ -54,11 +54,11 @@ autorizam dizer que:
 ## Evidências
 
 - A necessidade dessa separação já aparece antes da execução em
-  [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
+  [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
 - A confirmação prática da fraqueza relativa da baseline clean aparece em
-  [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md).
+  [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md).
 - A nova evidência intermediária de prior radial suave aparece em
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
 
 ## Implicações
 

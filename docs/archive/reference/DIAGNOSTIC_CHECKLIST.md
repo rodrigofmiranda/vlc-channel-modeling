@@ -10,12 +10,12 @@ Este documento operacionaliza o [TRAINING_PLAN_legacy.md](../active/TRAINING_PLA
 
 ## 1. Pre-condicoes
 
-- Estar em `/home/rodrigo/cVAe_2026_mdn_return`
+- Estar em `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
 - Dataset acessivel em `data/dataset_fullsquare_organized`
 - Branch e worktree conferidos:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 git status -sb
 git log --oneline -3
 ```
@@ -25,7 +25,7 @@ git log --oneline -3
 Use estas variaveis para evitar erro manual:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 
 export DATASET_ROOT=data/dataset_fullsquare_organized
 export OUTPUT_BASE=outputs

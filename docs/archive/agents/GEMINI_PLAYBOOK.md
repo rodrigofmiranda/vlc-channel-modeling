@@ -95,7 +95,7 @@ Nao chame de limitacao do modelo antes disso:
 Checklist minima:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m pytest tests -q
 python -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \

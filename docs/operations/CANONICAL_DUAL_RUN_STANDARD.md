@@ -16,7 +16,7 @@ O objetivo e evitar:
 Para a politica consolidada de carga, seguranca de GPU e o que deve ou nao ser
 tratado como arranjo canonico em host de GPU unica, ver tambem:
 
-- [DUAL_RUN_MANDATORY_RULES.md](/home/rodrigo/cVAe_2026_mdn_return/docs/operations/DUAL_RUN_MANDATORY_RULES.md)
+- [DUAL_RUN_MANDATORY_RULES.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/operations/DUAL_RUN_MANDATORY_RULES.md)
 
 ## 1. Slots Canonicos
 
@@ -24,8 +24,8 @@ Os dois slots permanentes sao:
 
 | slot | sessao `tmux` | container | repo host | repo dentro do container |
 | --- | --- | --- | --- | --- |
-| `algo1` | `algo1` | `cvae_algo1` | `/home/rodrigo/cVAe_2026_shape_fullcircle` | `/workspace/2026/feat_seq_bigru_residual_cvae` |
-| `algo2` | `algo2` | `cvae_algo2` | `/home/rodrigo/cVAe_2026_shape_fullcircle` | `/workspace/2026/feat_seq_bigru_residual_cvae` |
+| `algo1` | `algo1` | `cvae_algo1` | `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle` | `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae` |
+| `algo2` | `algo2` | `cvae_algo2` | `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle` | `${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae` |
 
 Regras:
 
@@ -38,7 +38,7 @@ Regras:
 
 O helper operacional central e:
 
-- [canonical_dual_run.sh](/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh)
+- [canonical_dual_run.sh](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh)
 
 Ele concentra quatro operacoes:
 
@@ -50,7 +50,7 @@ Ele concentra quatro operacoes:
 ### 2.1. Ver status
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
 ```
 
 Isso mostra:
@@ -62,8 +62,8 @@ Isso mostra:
 ### 2.2. Entrar em uma sessao
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh enter algo1
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh enter algo2
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh enter algo1
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh enter algo2
 ```
 
 ### 2.3. Enviar um comando simples
@@ -71,8 +71,8 @@ Isso mostra:
 O helper sempre troca antes para o diretorio canonico dentro do container.
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh send algo1 -- pwd
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh send algo2 -- git branch --show-current
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh send algo1 -- pwd
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh send algo2 -- git branch --show-current
 ```
 
 ## 3. Comando Padrao De Lancamento
@@ -82,20 +82,20 @@ O modo recomendado para iniciar um run novo e `run`.
 Formato:
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run <algo1|algo2> <run_tag> -- <comando...>
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run <algo1|algo2> <run_tag> -- <comando...>
 ```
 
 Exemplo:
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run algo1 e2_full -- \
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run algo1 e2_full -- \
   scripts/ops/train_support_final_full.sh e2
 ```
 
 Outro exemplo:
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run algo2 eval16qam_disk -- \
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh run algo2 eval16qam_disk -- \
   python3 scripts/analysis/run_eval_16qam_all_regimes.py --help
 ```
 
@@ -117,7 +117,7 @@ outputs/_launch_logs/<RUN_STAMP>_<RUN_SLOT>_<RUN_TAG>.log
 Para evitar ambiguidade, todo comando enviado por `send` ou `run` comeca em:
 
 ```text
-/workspace/2026/feat_seq_bigru_residual_cvae
+${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 ```
 
 Isso significa:
@@ -128,8 +128,8 @@ Isso significa:
 
 No host, os repos de referencia desta configuracao atual sao:
 
-- `algo1`: `/home/rodrigo/cVAe_2026_shape_fullcircle`
-- `algo2`: `/home/rodrigo/cVAe_2026_shape_fullcircle`
+- `algo1`: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
+- `algo2`: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
 
 ## 5. Convencao De Nomes
 
@@ -206,7 +206,7 @@ outputs/analysis/<campanha>/<RUN_STAMP>_<run_tag>
 Antes de disparar qualquer coisa:
 
 ```bash
-/home/rodrigo/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/scripts/ops/canonical_dual_run.sh status
 ```
 
 Para um run serio:

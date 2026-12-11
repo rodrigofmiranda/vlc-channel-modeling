@@ -45,7 +45,7 @@ Keep the always-loaded project memory concise in `CLAUDE.md`.
 
 Use Claude Code with this project in this order:
 
-1. launch from `/home/rodrigo/cVAe_2026_mdn_return`
+1. launch from `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
 2. confirm loaded memory with `/memory`
 3. keep the session in Plan Mode while doing Phase 0 and planning the next code change
 4. use `/rename` early so the session can be resumed later
@@ -208,7 +208,7 @@ Do not violate these rules:
 This is the subset of the repo that matters for this architecture project:
 
 ```text
-/home/rodrigo/cVAe_2026_mdn_return
+${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 ├── src/
 │   ├── config/
 │   │   ├── defaults.py
@@ -248,7 +248,7 @@ Expected write scope for this project:
 - [src/training/grid_plan.py](../../../src/training/grid_plan.py)
 - [src/evaluation/engine.py](../../../src/evaluation/engine.py)
 - [src/protocol/run.py](../../../src/protocol/run.py)
-- tests to add under `/home/rodrigo/cVAe_2026_mdn_return/tests/`
+- tests to add under `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/tests/`
 
 Files to read but preferably avoid editing unless necessary:
 
@@ -645,14 +645,14 @@ Recommended first model settings:
 ### Quick tests
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m pytest tests -q
 ```
 
 ### Targeted smoke train
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m src.training.train \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -668,7 +668,7 @@ python -m src.training.train \
 ### Reduced 12-regime protocol smoke
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -684,7 +684,7 @@ python -m src.protocol.run \
 ### Small global exploratory run
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m src.training.train \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \

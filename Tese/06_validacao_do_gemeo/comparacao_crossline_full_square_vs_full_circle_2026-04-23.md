@@ -17,14 +17,14 @@ Ele registra uma rodada específica de consolidação, já estabilizada, útil p
 
 ## Fontes canônicas usadas
 
-- [full_square vs full_circle master table](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
-- [16QAM crossline with legacy clean](/home/rodrigo/cVAe_2026_full_square/outputs/analysis/eval_16qam_crossline_20260423_with_legacy_clean/README.md)
-- [best_compare_large protocol leaderboard](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/protocol_leaderboard.csv)
-- [best_compare_large 16QAM manifest](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/benchmarks/16qam/eval_16qam_sel4_stats_20260423_040529/manifest_all_regimes_eval.csv)
-- [legacy2025 clean rerun protocol leaderboard](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv)
-- [legacy2025 clean rerun 16QAM manifest](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv)
-- [full_circle soft-radial master table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/full_circle_soft_radial_master_table_2026-04-22.md)
-- [full_circle 16QAM crossline summary](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
+- [full_square vs full_circle master table](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md)
+- [16QAM crossline with legacy clean](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/analysis/eval_16qam_crossline_20260423_with_legacy_clean/README.md)
+- [best_compare_large protocol leaderboard](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/exp_20260423_040722/tables/protocol_leaderboard.csv)
+- [best_compare_large 16QAM manifest](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/comparative/best_compare_large/full_data_sel4_overnight_20260423_040529/benchmarks/16qam/eval_16qam_sel4_stats_20260423_040529/manifest_all_regimes_eval.csv)
+- [legacy2025 clean rerun protocol leaderboard](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv)
+- [legacy2025 clean rerun 16QAM manifest](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv)
+- [full_circle soft-radial master table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/full_circle_soft_radial_master_table_2026-04-22.md)
+- [full_circle 16QAM crossline summary](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/analysis/eval_16qam_crossline_20260422_plus_soft_radial/crossline_summary/README.md)
 
 ## Status do texto
 
@@ -130,13 +130,13 @@ ser descartada por bug, mas sim por desempenho efetivo após correção.
 ## Evidências
 
 - A síntese canônica de comparação entre linhas está em
-  [full_square_vs_full_circle_master_table_2026-04-23.md](/home/rodrigo/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md).
+  [full_square_vs_full_circle_master_table_2026-04-23.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/knowledge/syntheses/full_square_vs_full_circle_master_table_2026-04-23.md).
 - O comparativo externo consolidado com cinco braços está em
-  [README.md](/home/rodrigo/cVAe_2026_full_square/outputs/analysis/eval_16qam_crossline_20260423_with_legacy_clean/README.md).
+  [README.md](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/analysis/eval_16qam_crossline_20260423_with_legacy_clean/README.md).
 - O rerun limpo do `legacy2025` fechou `1/12` no protocolo em
-  [protocol_leaderboard.csv](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv).
+  [protocol_leaderboard.csv](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/exp_20260423_114759/tables/protocol_leaderboard.csv).
 - A validação externa limpa do `legacy2025` fechou `12/12` regimes em
-  [manifest_all_regimes_eval.csv](/home/rodrigo/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv).
+  [manifest_all_regimes_eval.csv](${VLC_WORKSPACE_ROOT}/cVAe_2026_full_square/outputs/architectures/legacy_2025_zero_y/legacy2025_large_sel4_clean_rerun_20260423_114751/benchmarks/16qam/eval_16qam_sel4_stats_20260423_114751/manifest_all_regimes_eval.csv).
 
 ## Implicações
 

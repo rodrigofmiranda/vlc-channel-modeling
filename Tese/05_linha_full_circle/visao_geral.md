@@ -12,10 +12,10 @@ deve ser tratado como simples continuação automática de `shape`.
 
 ## Fontes canônicas usadas
 
-- [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
 
 ## Status do texto
 
@@ -52,9 +52,9 @@ devem permanecer distintas:
 ## Evidências
 
 - A necessidade de restart limpo e separado já estava explicitada em
-  [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
+  [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
 - A execução prática dessa separação foi documentada em
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md).
 
 ## Implicações
 

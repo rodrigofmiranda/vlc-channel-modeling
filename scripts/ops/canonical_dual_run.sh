@@ -12,8 +12,8 @@ declare -Ar CONTAINER_NAMES=(
 )
 
 declare -Ar HOST_REPOS=(
-  [algo1]="/home/rodrigo/cVAe_2026_shape_fullcircle"
-  [algo2]="/home/rodrigo/cVAe_2026_shape_fullcircle"
+  [algo1]="${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_shape_fullcircle"
+  [algo2]="${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_shape_fullcircle"
 )
 
 declare -Ar CONTAINER_REPOS=(

@@ -15,7 +15,7 @@ the project, do not start by guessing from the branch names alone.
 ## How To Copy The Current Active Work
 
 ```bash
-git clone https://github.com/rodrigofmiranda/cVAe_2026.git
+git clone https://github.com/rodrigofmiranda/vlc-channel-modeling.git
 cd cVAe_2026_mdn_return
 git fetch --all --prune
 git switch research/mdn-return-20260416

@@ -12,12 +12,12 @@ da linha `shape` e da posterior linha `full_circle`.
 
 ## Fontes canônicas usadas
 
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
-- [vlc_probabilistic_shaping_strategy](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
-- [support_ablation_e0_e3_comparison](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/support_ablation_e0_e3_comparison_2026-04-07.md)
-- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](/home/rodrigo/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
-- [shu_2020_probabilistic_shaping_optical](/home/rodrigo/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+- [vlc_probabilistic_shaping_strategy](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
+- [support_ablation_e0_e3_comparison](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/support_ablation_e0_e3_comparison_2026-04-07.md)
+- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
+- [shu_2020_probabilistic_shaping_optical](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
 
 ## Status do texto
 
@@ -60,14 +60,14 @@ Por isso, a leitura correta é:
 ## Evidências
 
 - A história da linha `shape` e suas leituras mais honestas estão em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
 - O reposicionamento científico de `full_circle` como trilha separada está em
-  [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
+  [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
 - A fundamentação técnica para não reduzir shaping a “ganho de marginal” está
   em
-  [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](/home/rodrigo/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
+  [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
   e
-  [shu_2020_probabilistic_shaping_optical](/home/rodrigo/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md).
+  [shu_2020_probabilistic_shaping_optical](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md).
 
 ## Implicações
 

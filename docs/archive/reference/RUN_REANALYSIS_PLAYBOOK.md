@@ -15,7 +15,7 @@ Answer quickly:
 ## Primary Tool
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python scripts/summarize_experiment.py outputs/exp_YYYYMMDD_HHMMSS
 ```
 

@@ -12,8 +12,8 @@ iniciais.
 
 ## Fontes canônicas usadas
 
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [WORKING_STATE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [WORKING_STATE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
 
 ## Status do texto
 
@@ -49,7 +49,7 @@ em problema de “qual estrutura de dependência o canal exige”.
 ## Evidências
 
 - A importância dessa transição está sintetizada em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md),
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md),
   especialmente na passagem “Traditional cVAE” para “Sequential Residual cVAE”.
 
 ## Implicações

@@ -12,9 +12,9 @@ deixou em aberto.
 
 ## Fontes canônicas usadas
 
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [WORKING_STATE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
-- [PROJECT_STATUS](/home/rodrigo/cVAe_2026_mdn_return/PROJECT_STATUS.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [WORKING_STATE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
+- [PROJECT_STATUS](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/PROJECT_STATUS.md)
 
 ## Status do texto
 
@@ -56,7 +56,7 @@ Esse resultado não diz que o problema acabou. Ele diz que:
 
 - Essa leitura está consolidada na seção “Second Major Shift: MDN Recovery On
   Full-Square” de
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
 
 ## Implicações
 

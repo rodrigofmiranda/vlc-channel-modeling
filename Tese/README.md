@@ -21,26 +21,26 @@ camada curada que sintetiza, interpreta e aponta para as fontes canônicas.
 
 ## Fontes canônicas usadas
 
-- [README do worktree mdn_return](/home/rodrigo/cVAe_2026_mdn_return/README.md)
-- [PROJECT_STATUS](/home/rodrigo/cVAe_2026_mdn_return/PROJECT_STATUS.md)
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [WORKING_STATE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
-- [support_ablation_e0_e3_comparison](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/support_ablation_e0_e3_comparison_2026-04-07.md)
-- [support_ablation_e3b_e4_followup](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/support_ablation_e3b_e4_followup_2026-04-07.md)
-- [support_scientific_screen_master_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/support_scientific_screen_master_table_2026-04-10.md)
-- [gate_validation_audit](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
-- [gate_threshold_calibration](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md)
-- [digital_twin_validation_foundation_table](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
-- [vlc_probabilistic_shaping_strategy](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
-- [vlc_shaping_experimental_methodology](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/vlc_shaping_experimental_methodology_2026-04-03.md)
-- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](/home/rodrigo/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
-- [shu_2020_probabilistic_shaping_optical](/home/rodrigo/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
-- [Askari e Lampe 2025 parsed](/home/rodrigo/cVAe_2026_shape/knowledge/papers/parsed/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance/document.md)
-- [Shu e Zhang 2020 parsed](/home/rodrigo/cVAe_2026_shape/knowledge/papers/parsed/shu_2020_probabilistic_shaping_optical/document.md)
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [README do worktree mdn_return](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/README.md)
+- [PROJECT_STATUS](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/PROJECT_STATUS.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [WORKING_STATE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/WORKING_STATE.md)
+- [support_ablation_e0_e3_comparison](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/support_ablation_e0_e3_comparison_2026-04-07.md)
+- [support_ablation_e3b_e4_followup](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/support_ablation_e3b_e4_followup_2026-04-07.md)
+- [support_scientific_screen_master_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/support_scientific_screen_master_table_2026-04-10.md)
+- [gate_validation_audit](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
+- [gate_threshold_calibration](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md)
+- [digital_twin_validation_foundation_table](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/digital_twin_validation_foundation_table_2026-04-11.md)
+- [vlc_probabilistic_shaping_strategy](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/vlc_probabilistic_shaping_strategy_2026-04-03.md)
+- [vlc_shaping_experimental_methodology](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/vlc_shaping_experimental_methodology_2026-04-03.md)
+- [askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance.md)
+- [shu_2020_probabilistic_shaping_optical](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/notes/shu_2020_probabilistic_shaping_optical.md)
+- [Askari e Lampe 2025 parsed](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/papers/parsed/askari_lampe_2025_probabilistic_shaping_nonlinearity_tolerance/document.md)
+- [Shu e Zhang 2020 parsed](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/papers/parsed/shu_2020_probabilistic_shaping_optical/document.md)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
 
 ## Status do texto
 
@@ -107,15 +107,15 @@ objetivo não é repetir tudo o que existe; o objetivo é deixar explícito:
 ## Evidências
 
 - O histórico `full_square` já está condensado em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md).
 - O `full_circle` real foi tratado em worktree separado e consolidado em
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
   e
-  [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
+  [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md).
 - A metodologia de validação foi auditada em
-  [gate_validation_audit](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
+  [gate_validation_audit](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_validation_audit_2026-04-11.md)
   e calibrada em
-  [gate_threshold_calibration](/home/rodrigo/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md).
+  [gate_threshold_calibration](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape/knowledge/syntheses/gate_threshold_calibration_2026-04-11.md).
 
 ## Implicações
 

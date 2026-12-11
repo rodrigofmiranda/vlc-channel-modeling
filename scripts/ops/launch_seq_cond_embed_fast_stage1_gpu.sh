@@ -37,10 +37,10 @@ fi
 
 detect_host_dataset_root() {
   local candidates=(
-    "/home/rodrigo/cVAe_2026/data/dataset_fullsquare_organized"
-    "/home/rodrigo/cVAe_2026_shape/data/dataset_fullsquare_organized"
-    "/home/rodrigo/cVAe_2026_mdn_anchor/data/dataset_fullsquare_organized"
-    "/home/rodrigo/cVAe_2026_mdn_explore/data/dataset_fullsquare_organized"
+    "${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026/data/dataset_fullsquare_organized"
+    "${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_shape/data/dataset_fullsquare_organized"
+    "${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_mdn_anchor/data/dataset_fullsquare_organized"
+    "${VLC_WORKSPACE_ROOT:-$HOME}/cVAe_2026_mdn_explore/data/dataset_fullsquare_organized"
   )
   local path
   for path in "${candidates[@]}"; do

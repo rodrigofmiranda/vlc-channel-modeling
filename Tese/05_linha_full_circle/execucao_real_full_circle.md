@@ -13,11 +13,11 @@ permitem.
 
 ## Fontes canônicas usadas
 
-- [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
-- [FULL_CIRCLE_VALIDATION_CHECKLIST](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
-- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
-- [leaderboard e2 shortlist](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/e2_finalists_shortlist_100k/exp_20260416_014727/protocol_leaderboard.csv)
-- [leaderboard g2 shortlist](/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/g2_shortlist_100k/exp_20260416_120619/protocol_leaderboard.csv)
+- [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+- [FULL_CIRCLE_VALIDATION_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_VALIDATION_CHECKLIST.md)
+- [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md)
+- [leaderboard e2 shortlist](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle/e2_finalists_shortlist_100k/exp_20260416_014727/protocol_leaderboard.csv)
+- [leaderboard g2 shortlist](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle/g2_shortlist_100k/exp_20260416_120619/protocol_leaderboard.csv)
 
 ## Status do texto
 
@@ -72,13 +72,13 @@ interpretáveis e um bloco de resolução já encerrado:
 ## Evidências
 
 - Os runs clean e geometry-biased estão catalogados no diretório
-  `/home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle`.
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle`.
 - Os follow-ups soft-radial também estão catalogados nesse diretório, com os
   prefixos `20260420_233254_soft_radial_*` e `20260421_234722_soft_radial_*`.
 - A interpretação metodológica de cada bloco está em
-  [FULL_CIRCLE_EXECUTION_PLAN](/home/rodrigo/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
+  [FULL_CIRCLE_EXECUTION_PLAN](${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/docs/active/FULL_CIRCLE_EXECUTION_PLAN.md)
   e
-  [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md).
+  [FULL_CIRCLE_CLEAN_RUN_CHECKLIST](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_CLEAN_RUN_CHECKLIST.md).
 
 ## Implicações
 

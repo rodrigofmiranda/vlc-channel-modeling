@@ -64,8 +64,8 @@ That yields one fully evaluated protocol run per batch size.
 Reference run first:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
-PYTHONPATH=/home/rodrigo/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
+PYTHONPATH=${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
   --protocol configs/one_regime_1p0m_300mA_sel4curr.json \
@@ -84,9 +84,9 @@ PYTHONPATH=/home/rodrigo/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
 Then escalate one step at a time:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 for bs in 8192 16384 32768 65536; do
-  PYTHONPATH=/home/rodrigo/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
+  PYTHONPATH=${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
     --dataset_root data/dataset_fullsquare_organized \
     --output_base outputs \
     --protocol configs/one_regime_1p0m_300mA_sel4curr.json \

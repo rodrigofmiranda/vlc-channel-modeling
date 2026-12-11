@@ -4,8 +4,8 @@ Date: 2026-04-17
 
 Purpose: document the next scientifically honest `full_circle` test direction
 for this project, based on the original shaping hypothesis from
-`/home/rodrigo/cVAe_2026_shape` and the execution evidence from
-`/home/rodrigo/cVAe_2026_shape_fullcircle`.
+`${VLC_WORKSPACE_ROOT}/cVAe_2026_shape` and the execution evidence from
+`${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`.
 
 ## Why This Note Exists
 
@@ -33,7 +33,7 @@ The original support-geometry hypothesis came from:
     memory, moments, and sequence effects
   - `Shu and Zhang (2020)` on practical shaping under hardware constraints
 - working branch:
-  - `/home/rodrigo/cVAe_2026_shape`
+  - `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape`
   - branch `feat/probabilistic-shaping-nonlinearity`
 
 The practical interpretation for this repo was:
@@ -73,7 +73,7 @@ Short version:
 
 The real `full_circle` screening happened in:
 
-- `/home/rodrigo/cVAe_2026_shape_fullcircle`
+- `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
 - branch `research/full-circle`
 
 The branch-level reading was:
@@ -223,13 +223,13 @@ To follow logs for the next clean run, use the exact pattern below after the
 new `RUN_STAMP` is known:
 
 ```bash
-tail -f /home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_lat10_100k_split_a/logs/*.log
+tail -f ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_lat10_100k_split_a/logs/*.log
 ```
 
 For the paired split-B logs:
 
 ```bash
-tail -f /home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_lat10_100k_split_b/logs/*.log
+tail -f ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_lat10_100k_split_b/logs/*.log
 ```
 
 ## Practical Reading For The Current Worktree

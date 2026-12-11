@@ -26,8 +26,8 @@ Do not reopen in this step:
 Use the parked Full Circle worktree, because the dataset and launcher already
 exist there:
 
-- repo: `/home/rodrigo/cVAe_2026_shape_fullcircle`
-- dataset: `/home/rodrigo/cVAe_2026_shape_fullcircle/data/FULL_CIRCLE_2026`
+- repo: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
+- dataset: `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/data/FULL_CIRCLE_2026`
 - launcher: `scripts/ops/train_full_circle_clean_bs8192_lat10.sh`
 
 ## Pre-Run
@@ -35,7 +35,7 @@ exist there:
 1. Start the dedicated tmux + Docker stack:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_shape_fullcircle && \
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle && \
 CVAE_TF25_TMUX_SESSION=fc-clean-next \
 CVAE_TF25_CONTAINER_NAME=cvae_fc_clean_next \
 scripts/ops/run_tf25_gpu.sh
@@ -44,7 +44,7 @@ scripts/ops/run_tf25_gpu.sh
 2. Attach to the stack:
 
 ```bash
-cd /home/rodrigo/cVAe_2026_shape_fullcircle && \
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle && \
 CVAE_TF25_TMUX_SESSION=fc-clean-next \
 scripts/ops/enter_tf25_gpu.sh
 ```
@@ -54,10 +54,10 @@ scripts/ops/enter_tf25_gpu.sh
 Inside the container, run exactly this:
 
 ```bash
-cd /workspace/2026/feat_seq_bigru_residual_cvae
+cd ${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae
 RUN_STAMP=$(date +%Y%m%d_%H%M%S)
-OUTPUT_BASE="/workspace/2026/feat_seq_bigru_residual_cvae/outputs/full_circle/${RUN_STAMP}_clean_bs8192_only_100k"
-DATASET_ROOT="/workspace/2026/feat_seq_bigru_residual_cvae/data/FULL_CIRCLE_2026" \
+OUTPUT_BASE="${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/outputs/full_circle/${RUN_STAMP}_clean_bs8192_only_100k"
+DATASET_ROOT="${VLC_PROJECT_ROOT}/feat_seq_bigru_residual_cvae/data/FULL_CIRCLE_2026" \
 OUTPUT_BASE="$OUTPUT_BASE" \
 STAT_MODE=quick \
 PATIENCE=50 \
@@ -72,7 +72,7 @@ scripts/ops/train_full_circle_clean_bs8192_lat10.sh \
 Host command to watch the run:
 
 ```bash
-tail -f /home/rodrigo/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_only_100k/logs/seed42.log
+tail -f ${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle/outputs/full_circle/<RUN_STAMP>_clean_bs8192_only_100k/logs/seed42.log
 ```
 
 ## Outcome

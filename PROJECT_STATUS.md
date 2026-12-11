@@ -7,7 +7,7 @@
 
 Worktrees git registradas neste repositorio:
 
-1. `/home/rodrigo/cVAe_2026_mdn_return`
+1. `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return`
   - branch: `research/mdn-return-20260416`
    - status: worktree ativa atual
    - foco: recuperar as falhas residuais de `G5` perto de `0.8 m` partindo da
@@ -77,7 +77,7 @@ Leitura atual:
   - o unico follow-up ainda justificavel e a promocao estreita do `e64` rapido do `S35`
 - fronteira de escopo importante:
   - a linha `full_circle` foi testada apenas na worktree separada
-    `/home/rodrigo/cVAe_2026_shape_fullcircle`
+    `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle`
   - leituras sobre geometria/suporte daquela branch `research/full-circle` nao
     devem ser tratadas como baseline automatico desta pasta `mdn_return`
 - proximo passo estrutural documentado:
@@ -263,7 +263,7 @@ Docs ativos:
 ## Como Retomar Rapidamente
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 git status -sb
 git worktree list
 python scripts/analysis/summarize_experiment.py "$(ls -td outputs/exp_* | head -1)"

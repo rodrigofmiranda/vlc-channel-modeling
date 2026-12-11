@@ -20,7 +20,7 @@ Use this first to confirm that the legacy variant still trains end-to-end in
 the canonical training entrypoint.
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m src.training.train \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -47,7 +47,7 @@ Protocol:
 - protocol file: `configs/one_regime_1p0m_300mA_sel4curr.json`
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 python -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
@@ -83,8 +83,8 @@ Protocol:
 - larger search preset: `legacy2025_large`
 
 ```bash
-cd /home/rodrigo/cVAe_2026_mdn_return
-PYTHONPATH=/home/rodrigo/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
+cd ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
+PYTHONPATH=${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return python3.8 -u -m src.protocol.run \
   --dataset_root data/dataset_fullsquare_organized \
   --output_base outputs \
   --protocol configs/one_regime_1p0m_300mA_sel4curr.json \

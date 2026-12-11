@@ -14,7 +14,7 @@ Principios praticos:
 
 ```text
 Contexto:
-- Repo: /home/rodrigo/cVAe_2026_mdn_return
+- Repo: ${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return
 - Branch: feat/channel-residual-architecture
 - Commit: eaef7f0
 - Objetivo atual: avaliar se a arquitetura residual reduz o vies por regime visto no concat

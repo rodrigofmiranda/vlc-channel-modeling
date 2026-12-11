@@ -15,9 +15,9 @@ Este arquivo cobre os três worktrees que sustentam a narrativa desta fase:
 
 ## Fontes canônicas usadas
 
-- [PROJECT_STATUS](/home/rodrigo/cVAe_2026_mdn_return/PROJECT_STATUS.md)
-- [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
-- [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
+- [PROJECT_STATUS](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/PROJECT_STATUS.md)
+- [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+- [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md)
 
 ## Status do texto
 
@@ -27,9 +27,9 @@ Este arquivo cobre os três worktrees que sustentam a narrativa desta fase:
 
 | Worktree | Branch atual | Papel científico principal |
 | --- | --- | --- |
-| `/home/rodrigo/cVAe_2026_mdn_return` | `research/mdn-return-20260416` | linha coordenada de retorno ao MDN, documentação ativa e reconstrução da linhagem `full_square` |
-| `/home/rodrigo/cVAe_2026_shape` | `feat/probabilistic-shaping-nonlinearity` | linha `shape`, auditoria de validação, screening científico A/B/C/D e sínteses metodológicas |
-| `/home/rodrigo/cVAe_2026_shape_fullcircle` | `research/full-circle` | execução real da hipótese `full_circle`, incluindo checklist de validação e runs limpos versus geometry-biased |
+| `${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return` | `research/mdn-return-20260416` | linha coordenada de retorno ao MDN, documentação ativa e reconstrução da linhagem `full_square` |
+| `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape` | `feat/probabilistic-shaping-nonlinearity` | linha `shape`, auditoria de validação, screening científico A/B/C/D e sínteses metodológicas |
+| `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle` | `research/full-circle` | execução real da hipótese `full_circle`, incluindo checklist de validação e runs limpos versus geometry-biased |
 
 ## Leitura correta por linha
 
@@ -44,9 +44,9 @@ Este arquivo cobre os três worktrees que sustentam a narrativa desta fase:
 ## Evidências
 
 - A separação explícita entre `full_square` e `full_circle` aparece em
-  [FULL_SQUARE_LINEAGE_TO_SHAPE](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
+  [FULL_SQUARE_LINEAGE_TO_SHAPE](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_SQUARE_LINEAGE_TO_SHAPE.md)
   e
-  [FULL_CIRCLE_NEXT_STEP](/home/rodrigo/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
+  [FULL_CIRCLE_NEXT_STEP](${VLC_WORKSPACE_ROOT}/cVAe_2026_mdn_return/docs/active/FULL_CIRCLE_NEXT_STEP.md).
 
 ## Implicações
 

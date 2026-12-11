@@ -56,7 +56,7 @@ The full map of public branches is in [docs/BRANCH_GUIDE.md](docs/BRANCH_GUIDE.m
 To copy the current active remote work into a fresh local clone:
 
 ```bash
-git clone https://github.com/rodrigofmiranda/cVAe_2026.git
+git clone https://github.com/rodrigofmiranda/vlc-channel-modeling.git
 cd cVAe_2026_mdn_return
 git fetch --all --prune
 git switch research/mdn-return-20260416
@@ -103,7 +103,7 @@ reading:
 Scope boundary for current work:
 
 - the `full_circle` line was only tested in the separate worktree
-  `/home/rodrigo/cVAe_2026_shape_fullcircle` on branch `research/full-circle`
+  `${VLC_WORKSPACE_ROOT}/cVAe_2026_shape_fullcircle` on branch `research/full-circle`
 - its geometry/support conclusions should be treated as branch-specific evidence,
   not as automatic assumptions for the current `mdn_return` line
 
